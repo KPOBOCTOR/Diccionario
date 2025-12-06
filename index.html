@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Diccionario de Ruso</title>
+    <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+<header>
+    <h1>Diccionario de Ruso</h1>
+    <p class="subtitulo"></p>
+    <input id="buscador" type="text" placeholder="Buscar palabra..." />
+</header>
+
+<!-- SECCIÓN INICIO -->
+<section id="inicio-section">
+    <label id="toggleAprendidas" class="toggle-aprendidas">
+        <input type="checkbox" id="checkAprendidas" />
+        Mostrar palabras aprendidas
+    </label>
+
+    <!-- Botones de juegos justo debajo del buscador y antes de las tarjetas -->
+    <div id="botones-juegos" style="margin-top: 20px;">
+        <button id="start-quiz-btn" style="font-family: Georgia, serif; cursor: pointer; margin-right: 10px;">
+            Comenzar Quiz
+        </button>
+        <button id="start-match-btn" style="font-family: Georgia, serif; cursor: pointer;">
+            Comenzar Juego de Emparejar
+        </button>
+    </div>
+
+    <!-- CONTENEDOR DE TARJETAS EN GRID -->
+    <main id="contenedor" class="grid"></main>
+
+    <!-- BOTÓN VOLVER ARRIBA -->
+    <button id="btnArriba">↑</button>
+</section>
+
+<!-- SECCIÓN QUIZ -->
+<section
+    id="quiz-container"
+    style="display: none; padding: 20px; background: #fff9e6; border: 2px solid #d4b07b; border-radius: 12px; margin-top: 30px;"
+>
+    <button
+        id="quiz-volver"
+        style="font-family: Georgia, serif; margin-bottom: 15px; cursor: pointer;"
+    >
+        ← Volver
+    </button>
+    <h3 id="quiz-pregunta"></h3>
+    <div id="quiz-opciones"></div>
+    <button id="quiz-siguiente" disabled> Siguiente </button>
+    <p id="quiz-feedback" style="margin-top: 10px; font-weight: bold;"></p>
+    <p id="quiz-puntaje" style="margin-top: 10px;"></p>
+</section>
+
+<!-- SECCIÓN EMPAREJAMIENTO -->
+<section
+    id="match-container"
+    style="display: none; margin-top: 20px; padding: 20px; background: #fff9e6; border: 2px solid #d4b07b; border-radius: 12px;"
+>
+    <button
+        id="match-volver"
+        style="font-family: Georgia, serif; margin-bottom: 15px; cursor: pointer;"
+    >
+        ← Volver
+    </button>
+    <div style="display: flex; gap: 30px;">
+        <div>
+            <h4>Ruso</h4>
+            <ul id="match-ruso" style="list-style: none; padding: 0;"></ul>
+        </div>
+        <div>
+            <h4>Español</h4>
+            <ul id="match-es" style="list-style: none; padding: 0;"></ul>
+        </div>
+    </div>
+    <button
+        id="match-check"
+        disabled
+        style="margin-top: 15px; font-family: Georgia, serif; cursor: pointer;"
+    >
+        Verificar respuestas
+    </button>
+    <p id="match-result" style="margin-top: 10px; font-weight: bold;"></p>
+</section>
+
+<footer>
+    <p></p>
+</footer>
+
+<script src="app.js"></script>
+<script src="adivina.js"></script>
+<script src="empareja.js"></script>
+
+</body>
+</html>

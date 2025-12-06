@@ -1,0 +1,240 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Georgia", serif;
+    background: #f3e7c9 url("img/pergamino-textura.jpg") repeat;
+    color: #3c2f2f;
+}
+
+/* Encabezado estilo pergamino */
+header {
+    text-align: center;
+    padding: 35px 10px;
+    border-bottom: 4px solid #b99963;
+    background: rgba(255, 245, 225, 0.7);
+    backdrop-filter: blur(3px);
+}
+
+/* Checkbox esquina superior derecha con estilo pergamino */
+.toggle-aprendidas {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: rgba(255, 245, 210, 0.85);
+  border: 2px solid #b99963;
+  padding: 8px 14px;
+  border-radius: 12px;
+  font-family: "Georgia", serif;
+  font-size: 16px;
+  color: #6b4f1d;
+  user-select: none;
+  cursor: pointer;
+  box-shadow: 2px 2px 6px rgba(120, 90, 50, 0.3);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.3s ease;
+}
+
+.toggle-aprendidas:hover {
+  background: rgba(255, 245, 210, 1);
+}
+
+.toggle-aprendidas input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #b99963; /* para navegadores modernos, color del check */
+  border-radius: 4px;
+  border: 1px solid #b99963;
+}
+
+.btnAprender {
+  background: #f6eedb;
+  border: 2px solid #b99963;
+  color: #6b4f1d;
+  font-family: "Georgia", serif;
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 1px 1px 3px rgba(120, 90, 50, 0.3);
+  transition: all 0.3s ease;
+  user-select: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  outline-offset: 2px;
+}
+
+.btnAprender:hover {
+  background: #eaddb9;
+  border-color: #a87b4c;
+  box-shadow: 2px 2px 6px rgba(120, 90, 50, 0.5);
+  color: #4a3610;
+}
+
+.btnAprender.aprendida {
+  background: #a7c789;  /* verde antiguo suave */
+  border-color: #5a7a38;
+  color: #33491c;
+  box-shadow: inset 0 0 5px #4c6b21;
+  cursor: default;
+}
+
+.btnAprender.aprendida:hover {
+  background: #9dc16d;
+  border-color: #4c6b21;
+  color: #2d3f14;
+  box-shadow: inset 0 0 7px #3f5516;
+}
+
+/* Opcional: icono check (emoji) */
+.btnAprender .check-icon {
+  font-size: 18px;
+  line-height: 1;
+}
+
+h1 {
+    font-size: 42px;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.subtitulo {
+    font-size: 18px;
+    margin-top: 6px;
+    color: #85684b;
+}
+
+/* Buscador manuscrito */
+#buscador {
+    margin-top: 15px;
+    width: 55%;
+    padding: 12px;
+    border: 3px solid #b99963;
+    background: #fffaf0;
+    font-family: "Georgia", serif;
+    font-size: 18px;
+    border-radius: 12px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#buscador:focus {
+    background: #fff4d9;
+    border-color: #8a6b43;
+}
+
+/* Grid para mostrar 4 columnas */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+/* Tarjetas estilo pergamino */
+.card {
+    background: #fff9e6;
+    padding: 20px;
+    border: 2px solid #d4b07b;
+    border-left: 6px solid #a87b4c;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(120, 90, 50, 0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 18px rgba(80, 55, 30, 0.35);
+}
+
+.card h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.card span {
+    font-size: 16px;
+    color: #7d644b;
+}
+
+/* Botón volver arriba */
+#btnArriba {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    padding: 12px 16px;
+    font-size: 18px;
+    background: #a87b4c;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    display: none;
+    transition: 0.3s;
+}
+
+#btnArriba:hover {
+    background: #8a6238;
+}
+
+/* ======== NUEVOS ESTILOS PARA LOS JUEGOS ======== */
+
+/* Botones de juegos en sección inicio */
+#botones-juegos {
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* Opciones del quiz - botones verticales y estilos */
+#quiz-opciones button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px 12px;
+  font-family: "Georgia", serif;
+  cursor: pointer;
+  border-radius: 8px;
+  border: 1px solid #b99963;
+  background: #fffaf0;
+  transition: background-color 0.3s ease;
+}
+
+#quiz-opciones button:hover:not(:disabled) {
+  background-color: #f0e6c8;
+}
+
+#quiz-opciones button:disabled {
+  cursor: default;
+  opacity: 0.7;
+}
+
+/* Listas del emparejamiento */
+#match-ruso, #match-es {
+  margin-bottom: 15px;
+}
+
+#match-ruso li, #match-es li {
+  padding: 10px 15px;
+  font-family: "Georgia", serif;
+  background: #fffaf0;
+  border: 1px solid #b99963;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 8px;
+  transition: background-color 0.3s ease;
+}
+
+#match-ruso li:hover, #match-es li:hover {
+  background-color: #f0e6c8;
+}
+
+/* Margen entre elementos en las secciones quiz y match */
+#quiz-container > *:not(:last-child),
+#match-container > *:not(:last-child) {
+  margin-bottom: 12px;
+}

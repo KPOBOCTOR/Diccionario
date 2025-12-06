@@ -1,0 +1,1414 @@
+[
+  {
+    "es": "Hola",
+    "ru": "Привет",
+    "pron": "Privet",
+    "ejemplo": "Привет, как дела?"
+  },
+  {
+    "es": "Gracias",
+    "ru": "Спасибо",
+    "pron": "Spasiba",
+    "ejemplo": "Спасибо за помощь."
+  },
+  {
+    "es": "Por favor",
+    "ru": "Пожалуйста",
+    "pron": "Pozhalusta",
+    "ejemplo": "Можно воды, пожалуйста."
+  },
+  {
+    "es": "Sí",
+    "ru": "Да",
+    "pron": "Da"
+  },
+  {
+    "es": "No",
+    "ru": "Нет",
+    "pron": "Nyet"
+  },
+  {
+    "es": "Amigo",
+    "ru": "Друг",
+    "pron": "Drug",
+    "ejemplo": "Он мой друг."
+  },
+  {
+    "es": "Libro",
+    "ru": "Книга",
+    "pron": "Kniga",
+    "ejemplo": "Я читаю книгу."
+  },
+  {
+    "es": "Agua",
+    "ru": "Вода",
+    "pron": "Voda"
+  },
+  {
+    "es": "Comida",
+    "ru": "Еда",
+    "pron": "Yedá"
+  },
+  {
+    "es": "Casa",
+    "ru": "Дом",
+    "pron": "Dom"
+  },
+  {
+    "es": "Escuela",
+    "ru": "Школа",
+    "pron": "Shkola"
+  },
+  {
+    "es": "Rápido",
+    "ru": "Быстро",
+    "pron": "Bístro"
+  },
+  {
+    "es": "Lento",
+    "ru": "Медленно",
+    "pron": "Myédlenno"
+  },
+  {
+    "es": "Trabajo",
+    "ru": "Работа",
+    "pron": "Rabotá"
+  },
+  {
+    "es": "Familia",
+    "ru": "Семья",
+    "pron": "Simyá"
+  },
+  {
+    "es": "Amor",
+    "ru": "Любовь",
+    "pron": "Lyubóv"
+  },
+  {
+    "es": "Tiempo",
+    "ru": "Время",
+    "pron": "Vrémyá"
+  },
+  {
+    "es": "Gato",
+    "ru": "Кот",
+    "pron": "Kot"
+  },
+  {
+    "es": "Perro",
+    "ru": "Собака",
+    "pron": "Sabáka"
+  },
+  {
+    "es": "Música",
+    "ru": "Музыка",
+    "pron": "Múzika"
+  },
+  
+  {
+    "es": "Ciudad",
+    "ru": "Город",
+    "pron": "Górod",
+    "ejemplo": "Это большой город."
+  },
+  {
+    "es": "País",
+    "ru": "Страна",
+    "pron": "Straná",
+    "ejemplo": "Россия — большая страна."
+  },
+  {
+    "es": "Coche",
+    "ru": "Машина",
+    "pron": "Mashína",
+    "ejemplo": "У меня есть машина."
+  },
+  {
+    "es": "Mesa",
+    "ru": "Стол",
+    "pron": "Stol",
+    "ejemplo": "Книга на столе."
+  },
+  {
+    "es": "Silla",
+    "ru": "Стул",
+    "pron": "Stul",
+    "ejemplo": "Я сижу на стуле."
+  },
+  {
+    "es": "Ventana",
+    "ru": "Окно",
+    "pron": "Aknó",
+    "ejemplo": "Окно открыто."
+  },
+  {
+    "es": "Puerta",
+    "ru": "Дверь",
+    "pron": "Dvyér",
+    "ejemplo": "Закрой дверь."
+  },
+  {
+    "es": "Camino",
+    "ru": "Дорога",
+    "pron": "Doróga",
+    "ejemplo": "Дорога длинная."
+  },
+  {
+    "es": "Cielo",
+    "ru": "Небо",
+    "pron": "Néba",
+    "ejemplo": "Небо голубое."
+  },
+  {
+    "es": "Sol",
+    "ru": "Солнце",
+    "pron": "Sólntse",
+    "ejemplo": "Солнце светит."
+  },
+  {
+    "es": "Luna",
+    "ru": "Луна",
+    "pron": "Luná",
+    "ejemplo": "Луна яркая."
+  },
+  {
+    "es": "Estrella",
+    "ru": "Звезда",
+    "pron": "Zvezdá",
+    "ejemplo": "Это яркая звезда."
+  },
+  {
+    "es": "Río",
+    "ru": "Река",
+    "pron": "Reká",
+    "ejemplo": "Река глубокая."
+  },
+  {
+    "es": "Montaña",
+    "ru": "Гора",
+    "pron": "Garà",
+    "ejemplo": "Мы поднялись на гору."
+  },
+  {
+    "es": "Bosque",
+    "ru": "Лес",
+    "pron": "Les",
+    "ejemplo": "Мы гуляем в лесу."
+  },
+  {
+    "es": "Trabajo",
+    "ru": "Работа",
+    "pron": "Rabotá",
+    "ejemplo": "Я иду на работу."
+  },
+  {
+    "es": "Universidad",
+    "ru": "Университет",
+    "pron": "Univérsityet",
+    "ejemplo": "Я учусь в университете."
+  },
+  {
+    "es": "Libro",
+    "ru": "Книга",
+    "pron": "Kniga",
+    "ejemplo": "Я читаю книгу."
+  },
+  {
+    "es": "Papel",
+    "ru": "Бумага",
+    "pron": "Bumága",
+    "ejemplo": "Мне нужна бумага."
+  },
+  {
+    "es": "Teléfono",
+    "ru": "Телефон",
+    "pron": "Telefón",
+    "ejemplo": "Где мой телефон?"
+  },
+  {
+    "es": "Reloj",
+    "ru": "Часы",
+    "pron": "Chasý",
+    "ejemplo": "Мои часы сломались."
+  },
+  {
+    "es": "Zapato",
+    "ru": "Обувь",
+    "pron": "Óbuv",
+    "ejemplo": "Мне нужна новая обувь."
+  },
+  {
+    "es": "Ropa",
+    "ru": "Одежда",
+    "pron": "Adyézhda",
+    "ejemplo": "Я купил новую одежду."
+  },
+  {
+    "es": "Pan",
+    "ru": "Хлеб",
+    "pron": "Jleb",
+    "ejemplo": "Я купил хлеб."
+  },
+  {
+    "es": "Leche",
+    "ru": "Молоко",
+    "pron": "Malakó",
+    "ejemplo": "Я пью молоко."
+  },
+  {
+    "es": "Fruta",
+    "ru": "Фрукты",
+    "pron": "Frúkty",
+    "ejemplo": "Я люблю фрукты."
+  },
+  {
+    "es": "Verdura",
+    "ru": "Овощи",
+    "pron": "Óvoshchi",
+    "ejemplo": "Овощи полезные."
+  },
+  {
+    "es": "Tienda",
+    "ru": "Магазин",
+    "pron": "Magazín",
+    "ejemplo": "Я иду в магазин."
+  },
+  {
+    "es": "Dinero",
+    "ru": "Деньги",
+    "pron": "Dyéngui",
+    "ejemplo": "У меня нет денег."
+  },
+  {
+    "es": "Amigo",
+    "ru": "Друг",
+    "pron": "Drug",
+    "ejemplo": "Он мой друг."
+  },
+  
+  {
+    "es": "Ser / Estar",
+    "ru": "Быть",
+    "pron": "Byt",
+    "ejemplo": "Я хочу быть дома."
+  },
+  {
+    "es": "Tener",
+    "ru": "Иметь",
+    "pron": "Imét",
+    "ejemplo": "Я имею машину."
+  },
+  {
+    "es": "Hacer",
+    "ru": "Делать",
+    "pron": "Délat",
+    "ejemplo": "Что ты делаешь?"
+  },
+  {
+    "es": "Ir",
+    "ru": "Идти",
+    "pron": "Ití",
+    "ejemplo": "Я иду домой."
+  },
+  {
+    "es": "Ir (transporte)",
+    "ru": "Ехать",
+    "pron": "Yéjat",
+    "ejemplo": "Я еду в школу."
+  },
+  {
+    "es": "Venir",
+    "ru": "Приходить",
+    "pron": "Prijodít",
+    "ejemplo": "Он приходит вечером."
+  },
+  {
+    "es": "Ver",
+    "ru": "Видеть",
+    "pron": "Vídyet",
+    "ejemplo": "Я вижу тебя."
+  },
+  {
+    "es": "Escuchar",
+    "ru": "Слушать",
+    "pron": "Slúshat",
+    "ejemplo": "Я слушаю музыку."
+  },
+  {
+    "es": "Hablar",
+    "ru": "Говорить",
+    "pron": "Gavarít",
+    "ejemplo": "Я говорю по-испански."
+  },
+  {
+    "es": "Leer",
+    "ru": "Читать",
+    "pron": "Chitát",
+    "ejemplo": "Я читаю книгу."
+  },
+  {
+    "es": "Escribir",
+    "ru": "Писать",
+    "pron": "Pisát",
+    "ejemplo": "Он пишет письмо."
+  },
+  {
+    "es": "Comer",
+    "ru": "Есть",
+    "pron": "Yést",
+    "ejemplo": "Я люблю есть."
+  },
+  {
+    "es": "Beber",
+    "ru": "Пить",
+    "pron": "Pit",
+    "ejemplo": "Я пью воду."
+  },
+  {
+    "es": "Dormir",
+    "ru": "Спать",
+    "pron": "Spat",
+    "ejemplo": "Мне нужно спать."
+  },
+  {
+    "es": "Trabajar",
+    "ru": "Работать",
+    "pron": "Rabótat",
+    "ejemplo": "Я работаю дома."
+  },
+  {
+    "es": "Estudiar",
+    "ru": "Учиться",
+    "pron": "Uchítsa",
+    "ejemplo": "Я учусь в университете."
+  },
+  {
+    "es": "Pensar",
+    "ru": "Думать",
+    "pron": "Dúmat",
+    "ejemplo": "Я думаю о тебе."
+  },
+  {
+    "es": "Creer",
+    "ru": "Верить",
+    "pron": "Véryt",
+    "ejemplo": "Я верю тебе."
+  },
+  {
+    "es": "Saber",
+    "ru": "Знать",
+    "pron": "Znat",
+    "ejemplo": "Я знаю ответ."
+  },
+  {
+    "es": "Querer",
+    "ru": "Хотеть",
+    "pron": "Jotét",
+    "ejemplo": "Я хочу кофе."
+  },
+  {
+    "es": "Poder",
+    "ru": "Мочь",
+    "pron": "Moch",
+    "ejemplo": "Я могу помочь."
+  },
+  {
+    "es": "Dar",
+    "ru": "Давать",
+    "pron": "Davát",
+    "ejemplo": "Я даю тебе подарок."
+  },
+  {
+    "es": "Tomar / Coger",
+    "ru": "Брать",
+    "pron": "Brat",
+    "ejemplo": "Я беру книгу."
+  },
+  {
+    "es": "Abrir",
+    "ru": "Открывать",
+    "pron": "Atkryvát",
+    "ejemplo": "Открой дверь."
+  },
+  {
+    "es": "Cerrar",
+    "ru": "Закрывать",
+    "pron": "Zakryvát",
+    "ejemplo": "Закрой окно."
+  },
+  {
+    "es": "Entrar",
+    "ru": "Входить",
+    "pron": "Vhodít",
+    "ejemplo": "Я вхожу в дом."
+  },
+  {
+    "es": "Salir",
+    "ru": "Выходить",
+    "pron": "Vykhodít",
+    "ejemplo": "Я выхожу на улицу."
+  },
+  {
+    "es": "Llamar",
+    "ru": "Звонить",
+    "pron": "Zvonít",
+    "ejemplo": "Я звоню маме."
+  },
+  {
+    "es": "Ayudar",
+    "ru": "Помогать",
+    "pron": "Pomogát",
+    "ejemplo": "Я помогаю другу."
+  },
+  {
+    "es": "Jugar",
+    "ru": "Играть",
+    "pron": "Igrát",
+    "ejemplo": "Дети играют."
+  },
+  {
+    "es": "Esperar",
+    "ru": "Ждать",
+    "pron": "Jdat",
+    "ejemplo": "Я жду автобус."
+  },
+  {
+    "es": "Caminar",
+    "ru": "Ходить",
+    "pron": "Jodít",
+    "ejemplo": "Я хожу в парк."
+  },
+  {
+    "es": "Saltar",
+    "ru": "Прыгать",
+    "pron": "Prýgat",
+    "ejemplo": "Он прыгает высоко."
+  },
+  {
+    "es": "Encontrar",
+    "ru": "Находить",
+    "pron": "Najodít",
+    "ejemplo": "Я нашёл ключи."
+  },
+  {
+    "es": "Buscar",
+    "ru": "Искать",
+    "pron": "Iskát",
+    "ejemplo": "Я ищу свой телефон."
+  },
+  {
+    "es": "Sentarse",
+    "ru": "Сидеть",
+    "pron": "Sidét",
+    "ejemplo": "Я сижу на стуле."
+  },
+  {
+    "es": "Levantarse",
+    "ru": "Вставать",
+    "pron": "Vstavát",
+    "ejemplo": "Я встаю рано."
+  },
+  {
+    "es": "Llevar",
+    "ru": "Носить",
+    "pron": "Nosít",
+    "ejemplo": "Я ношу одежду."
+  },
+  {
+    "es": "Cambiar",
+    "ru": "Менять",
+    "pron": "Menyát",
+    "ejemplo": "Я меняю план."
+  },
+  {
+    "es": "Comprar",
+    "ru": "Покупать",
+    "pron": "Pokupát",
+    "ejemplo": "Я покупаю хлеб."
+  },
+  
+  {
+    "es": "hija",
+    "ru": "дочь",
+    "pron": "doch",
+    "ejemplo": "Моя дочь дома."
+  },
+  {
+    "es": "dormitar",
+    "ru": "дремать",
+    "pron": "dremat",
+    "ejemplo": "Я люблю дремать после обеда."
+  },
+  {
+    "es": "amigo",
+    "ru": "друг",
+    "pron": "drug",
+    "ejemplo": "Он мой друг."
+  },
+  {
+    "es": "dinero",
+    "ru": "другой",
+    "pron": "drugói",
+    "ejemplo": "Это другой пример."
+  },
+  {
+    "es": "pensamiento",
+    "ru": "дума",
+    "pron": "duma",
+    "ejemplo": "У меня есть одна дума."
+  },
+  {
+    "es": "pensar",
+    "ru": "думать",
+    "pron": "dúmat",
+    "ejemplo": "Я думаю о тебе."
+  },
+  {
+    "es": "espíritu",
+    "ru": "дух",
+    "pron": "duj",
+    "ejemplo": "У него сильный дух."
+  },
+  {
+    "es": "alma",
+    "ru": "душа",
+    "pron": "dushá",
+    "ejemplo": "У него добрая душа."
+  },
+  {
+    "es": "querida",
+    "ru": "душенька",
+    "pron": "dúshen'ka",
+    "ejemplo": "Как ты, душенька?"
+  },
+  {
+    "es": "respiración",
+    "ru": "дыхание",
+    "pron": "dyjánie",
+    "ejemplo": "Дыхание стало тихим."
+  },
+  {
+    "es": "respirar",
+    "ru": "дышать",
+    "pron": "dyshát",
+    "ejemplo": "Трудно дышать."
+  },
+  {
+    "es": "apenas",
+    "ru": "едва",
+    "pron": "yedvá",
+    "ejemplo": "Он едва дышит."
+  },
+  {
+    "es": "viaje",
+    "ru": "езда",
+    "pron": "yezda",
+    "ejemplo": "Езда была долгой."
+  },
+  {
+    "es": "sí (confirmación)",
+    "ru": "если",
+    "pron": "yésli",
+    "ejemplo": "Если хочешь, пойдём."
+  },
+  {
+    "es": "comer",
+    "ru": "есть",
+    "pron": "yest",
+    "ejemplo": "Я люблю есть фрукты."
+  },
+  {
+    "es": "hay",
+    "ru": "есть",
+    "pron": "yest",
+    "ejemplo": "У меня есть время."
+  },
+  {
+    "es": "ir (en vehículo)",
+    "ru": "ехать",
+    "pron": "yekhat",
+    "ejemplo": "Я еду домой."
+  },
+  {
+    "es": "viajar",
+    "ru": "ехать",
+    "pron": "yekhat",
+    "ejemplo": "Мы едем в Москву."
+  },
+  {
+    "es": "todavía",
+    "ru": "ещё",
+    "pron": "yushchó",
+    "ejemplo": "Я ещё здесь."
+  },
+  {
+    "es": "lástima",
+    "ru": "жалко",
+    "pron": "zhalko",
+    "ejemplo": "Мне жалко его."
+  },
+  {
+    "es": "pena",
+    "ru": "жалость",
+    "pron": "zhalost",
+    "ejemplo": "Это большая жалость."
+  },
+  {
+    "es": "calor (hace)",
+    "ru": "жарко",
+    "pron": "zharko",
+    "ejemplo": "На улице жарко."
+  },
+  {
+    "es": "esperar",
+    "ru": "ждать",
+    "pron": "zhdat",
+    "ejemplo": "Я жду автобус."
+  },
+  {
+    "es": "pues",
+    "ru": "же",
+    "pron": "zhe",
+    "ejemplo": "Это же правда."
+  },
+  {
+    "es": "deseoso",
+    "ru": "желанный",
+    "pron": "zhelánnyj",
+    "ejemplo": "Это желанный подарок."
+  },
+  {
+    "es": "mujer, esposa",
+    "ru": "жена",
+    "pron": "zhená",
+    "ejemplo": "Моя жена дома."
+  },
+  {
+    "es": "casado",
+    "ru": "женат",
+    "pron": "zhenát",
+    "ejemplo": "Он женат."
+  },
+  {
+    "es": "casarse",
+    "ru": "жениться",
+    "pron": "zhenítsa",
+    "ejemplo": "Он хочет жениться."
+  },
+  {
+    "es": "novio formal",
+    "ru": "жених",
+    "pron": "zheníj",
+    "ejemplo": "Жених ждёт."
+  },
+  {
+    "es": "mujer (casada o no)",
+    "ru": "женщина",
+    "pron": "zhénshina",
+    "ejemplo": "Она женщина."
+  },
+  {
+    "es": "pintura",
+    "ru": "живопись",
+    "pron": "zhívopis",
+    "ejemplo": "Мне нравится живопись."
+  },
+  {
+    "es": "vida",
+    "ru": "жизнь",
+    "pron": "zhizn",
+    "ejemplo": "Жизнь прекрасна."
+  },
+  {
+    "es": "vivir",
+    "ru": "жить",
+    "pron": "zhit",
+    "ejemplo": "Я живу здесь."
+  },
+  {
+    "es": "revista",
+    "ru": "журнал",
+    "pron": "zhurnál",
+    "ejemplo": "Я читаю журнал."
+  },
+  {
+    "es": "periodista (m)",
+    "ru": "журналист",
+    "pron": "zhurnalíst",
+    "ejemplo": "Он журналист."
+  },
+  {
+    "es": "periodista (f)",
+    "ru": "журналистка",
+    "pron": "zhurnalístka",
+    "ejemplo": "Она журналистка."
+  },
+
+  { "es": "aprender", "ru": "учить", "pron": "uchít", "ejemplo": "Я учу русский язык." },
+  { "es": "estudiar", "ru": "учиться", "pron": "uchítsya", "ejemplo": "Я учусь в университете." },
+  { "es": "enseñar", "ru": "преподавать", "pron": "prepodavát", "ejemplo": "Он преподаёт историю." },
+  { "es": "trabajar", "ru": "работать", "pron": "rabótat", "ejemplo": "Я работаю дома." },
+  { "es": "descansar", "ru": "отдыхать", "pron": "otdyját", "ejemplo": "Мы отдыхаем на море." },
+  { "es": "viajar", "ru": "путешествовать", "pron": "puteshéstvovat", "ejemplo": "Я люблю путешествовать." },
+  { "es": "caminar", "ru": "ходить", "pron": "jodít", "ejemplo": "Я хожу в школу пешком." },
+  { "es": "correr", "ru": "бежать", "pron": "bezhát", "ejemplo": "Он бежит быстро." },
+  { "es": "leer", "ru": "читать", "pron": "chitát", "ejemplo": "Я читаю книгу." },
+  { "es": "escribir", "ru": "писать", "pron": "pisát", "ejemplo": "Она пишет письмо." },
+  { "es": "entrar", "ru": "входить", "pron": "vhodít", "ejemplo": "Он входит в дом." },
+  { "es": "salir", "ru": "выходить", "pron": "vykhodít", "ejemplo": "Мы выходим на улицу." },
+  { "es": "abrir", "ru": "открывать", "pron": "otkryvát", "ejemplo": "Открой дверь, пожалуйста." },
+  { "es": "cerrar", "ru": "закрывать", "pron": "zakryvát", "ejemplo": "Она закрывает окно." },
+  { "es": "comprar", "ru": "покупать", "pron": "pokupát", "ejemplo": "Я покупаю хлеб." },
+  { "es": "vender", "ru": "продавать", "pron": "prodavát", "ejemplo": "Она продаёт одежду." },
+  { "es": "poder", "ru": "мочь", "pron": "moch", "ejemplo": "Я могу помочь." },
+  { "es": "querer", "ru": "хотеть", "pron": "khotét", "ejemplo": "Я хочу пить." },
+  { "es": "deber", "ru": "должен", "pron": "dólzhen", "ejemplo": "Я должен идти." },
+  { "es": "amar", "ru": "любить", "pron": "lyubít", "ejemplo": "Я люблю тебя." },
+  { "es": "odiar", "ru": "ненавидеть", "pron": "nenavídet", "ejemplo": "Он ненавидит ложь." },
+  { "es": "pensar", "ru": "думать", "pron": "dúmat", "ejemplo": "Я думаю о будущем." },
+  { "es": "recordar", "ru": "помнить", "pron": "pómnit", "ejemplo": "Я помню этот день." },
+  { "es": "olvidar", "ru": "забывать", "pron": "zabyvát", "ejemplo": "Он забывает ключи." },
+  { "es": "llamar", "ru": "звать", "pron": "zvat", "ejemplo": "Меня зовут Анна." },
+  { "es": "llamar (teléfono)", "ru": "звонить", "pron": "zvonít", "ejemplo": "Я звоню маме." },
+  { "es": "ayudar", "ru": "помогать", "pron": "pomogát", "ejemplo": "Он помогает другу." },
+  { "es": "sentarse", "ru": "сидеть", "pron": "sidét", "ejemplo": "Я сижу на стуле." },
+  { "es": "levantarse", "ru": "вставать", "pron": "vstavát", "ejemplo": "Я встаю рано." },
+  { "es": "dormir", "ru": "спать", "pron": "spat", "ejemplo": "Ребёнок спит." },
+  { "es": "beber", "ru": "пить", "pron": "pit", "ejemplo": "Я пью воду." },
+  { "es": "comer", "ru": "есть", "pron": "yest", "ejemplo": "Мы едим суп." },
+  { "es": "escuchar", "ru": "слушать", "pron": "slushat", "ejemplo": "Я слушаю музыку." },
+  { "es": "ver", "ru": "видеть", "pron": "vídet", "ejemplo": "Я вижу машину." },
+  { "es": "mirar", "ru": "смотреть", "pron": "smotrét", "ejemplo": "Она смотрит фильм." },
+  { "es": "sentir", "ru": "чувствовать", "pron": "chuvstvovat", "ejemplo": "Я чувствую холод." },
+  { "es": "entender", "ru": "понимать", "pron": "ponimát", "ejemplo": "Я понимаю тебя." },
+  { "es": "preguntar", "ru": "спрашивать", "pron": "spráshivat", "ejemplo": "Я спрашиваю учителя." },
+  { "es": "responder", "ru": "отвечать", "pron": "otvechát", "ejemplo": "Он отвечает правильно." },
+  { "es": "conocer", "ru": "знать", "pron": "znat", "ejemplo": "Я знаю этот город." },
+
+
+  
+  { "es": "Abeja", "ru": "Пчела", "pron": "Pchela", "ejemplo": "Пчела летит над цветами." },
+  { "es": "Abejorro", "ru": "Шмель", "pron": "Shmel", "ejemplo": "Шмель жужжит громко." },
+  { "es": "Aguila", "ru": "Орел", "pron": "Oryol", "ejemplo": "Орел высоко летает." },
+  { "es": "Alce", "ru": "Лось", "pron": "Los", "ejemplo": "Лось стоит возле реки." },
+  { "es": "Antílope", "ru": "Антилопа", "pron": "Antilopa", "ejemplo": "Антилопа быстро бегает." },
+  { "es": "Araña", "ru": "Паук", "pron": "Pauk", "ejemplo": "Паук плетет паутину." },
+  { "es": "Ardilla", "ru": "Белка", "pron": "Byelka", "ejemplo": "Белка ест орехи." },
+  { "es": "Avestruz", "ru": "Страус", "pron": "Straus", "ejemplo": "Страус не умеет летать." },
+  { "es": "Ballena", "ru": "Кит", "pron": "Kit", "ejemplo": "Кит — самое большое животное." },
+  { "es": "Barracuda", "ru": "Барракуда", "pron": "Barrakuda", "ejemplo": "Барракуда живёт в море." },
+  { "es": "Búfalo", "ru": "Буйвол", "pron": "Búyvol", "ejemplo": "Буйволы живут стадами." },
+  { "es": "Burro", "ru": "Осел", "pron": "Osyol", "ejemplo": "Осел стоял у дома." },
+  { "es": "Caballo", "ru": "Лошадь", "pron": "Loshad", "ejemplo": "Лошадь быстро бежит." },
+  { "es": "Cabra", "ru": "Коза", "pron": "Koza", "ejemplo": "Коза ест траву." },
+  { "es": "Camaleón", "ru": "Хамелеон", "pron": "Khamelyeon", "ejemplo": "Хамелеон меняет цвет." },
+  { "es": "Camello", "ru": "Верблюд", "pron": "Verblyud", "ejemplo": "Верблюд живёт в пустыне." },
+  { "es": "Cangrejo", "ru": "Краб", "pron": "Krab", "ejemplo": "Краб ползёт по песку." },
+  { "es": "Canguro", "ru": "Кенгуру", "pron": "Kengurú", "ejemplo": "Кенгуру скачет высоко." },
+  { "es": "Caracol", "ru": "Улитка", "pron": "Ulitka", "ejemplo": "Улитка медленно ползёт." },
+  { "es": "Castor", "ru": "Бобр", "pron": "Bobr", "ejemplo": "Бобр строит плотину." },
+  { "es": "Cerdo", "ru": "Свинья", "pron": "Svinya", "ejemplo": "Свинья лежит в грязи." },
+  { "es": "Cebra", "ru": "Зебра", "pron": "Zebra", "ejemplo": "Зебра имеет полосы." },
+  { "es": "Chacal", "ru": "Шакал", "pron": "Shakal", "ejemplo": "Шакал охотится ночью." },
+  { "es": "Chimpancé", "ru": "Шимпанзе", "pron": "Shimpanzé", "ejemplo": "Шимпанзе очень умные." },
+  { "es": "Ciervo", "ru": "Олень", "pron": "Olen", "ejemplo": "Олень живёт в лесу." },
+  { "es": "Cisne", "ru": "Лебедь", "pron": "Lyebyed", "ejemplo": "Лебедь плавает по озеру." },
+  { "es": "Cocodrilo", "ru": "Крокодил", "pron": "Krokodil", "ejemplo": "Крокодил лежит у воды." },
+  { "es": "Cóndor", "ru": "Кондор", "pron": "Kondor", "ejemplo": "Кондор парит в небе." },
+  { "es": "Conejo", "ru": "Кролик", "pron": "Krolik", "ejemplo": "Кролик ест морковь." },
+  { "es": "Cuervo", "ru": "Ворон", "pron": "Voron", "ejemplo": "Ворон каркает громко." },
+  { "es": "Delfín", "ru": "Дельфин", "pron": "Delfin", "ejemplo": "Дельфины любят играть." },
+  { "es": "Elefante", "ru": "Слон", "pron": "Slon", "ejemplo": "Слон большой и сильный." },
+  { "es": "Escorpión", "ru": "Скорпион", "pron": "Skorpión", "ejemplo": "Скорпион опасен." },
+  { "es": "Faisán", "ru": "Фазан", "pron": "Fazan", "ejemplo": "Фазан живёт в лесу." },
+  { "es": "Flamenco", "ru": "Фламинго", "pron": "Flamingo", "ejemplo": "Фламинго розового цвета." },
+  { "es": "Foca", "ru": "Тюлень", "pron": "Tyulen", "ejemplo": "Тюлень лежит на льду." },
+  { "es": "Gallina", "ru": "Курица", "pron": "Kuritsa", "ejemplo": "Курица несёт яйца." },
+  { "es": "Gallo", "ru": "Петух", "pron": "Petukh", "ejemplo": "Петух поёт утром." },
+  { "es": "Gato", "ru": "Кот", "pron": "Kot", "ejemplo": "Кот спит на диване." },
+  { "es": "Gaviota", "ru": "Чайка", "pron": "Chayka", "ejemplo": "Чайка летает над морем." },
+  { "es": "Gorila", "ru": "Горилла", "pron": "Gorilla", "ejemplo": "Горилла сильная." },
+  { "es": "Grillo", "ru": "Сверчок", "pron": "Sverchok", "ejemplo": "Сверчок поёт ночью." },
+  { "es": "Halcon", "ru": "Сокол", "pron": "Sokol", "ejemplo": "Сокол охотится быстро." },
+  { "es": "Hiena", "ru": "Гиена", "pron": "Giyena", "ejemplo": "Гиены смеются." },
+  { "es": "Hipopótamo", "ru": "Бегемот", "pron": "Byegemot", "ejemplo": "Бегемот живёт в реке." },
+  { "es": "Hormiga", "ru": "Муравей", "pron": "Muravyey", "ejemplo": "Муравей маленький." },
+  { "es": "Jabalí", "ru": "Кабан", "pron": "Kaban", "ejemplo": "Кабан бежит по лесу." },
+  { "es": "Jirafa", "ru": "Жираф", "pron": "Zhiraf", "ejemplo": "Жираф высокий." },
+  { "es": "Koala", "ru": "Коала", "pron": "Koala", "ejemplo": "Коала живёт в Австралии." },
+  { "es": "Lagarto", "ru": "Ящерица", "pron": "Yasheritsa", "ejemplo": "Ящерица быстро бегает." },
+  { "es": "León", "ru": "Лев", "pron": "Lev", "ejemplo": "Лев — царь зверей." },
+  { "es": "Leopardo", "ru": "Леопард", "pron": "Leopard", "ejemplo": "Леопард прыгает далеко." },
+  { "es": "Lobo", "ru": "Волк", "pron": "Volk", "ejemplo": "Волк воет ночью." },
+  { "es": "Llama", "ru": "Лама", "pron": "Lama", "ejemplo": "Лама живёт в горах." },
+  { "es": "Loro", "ru": "Попугай", "pron": "Popugay", "ejemplo": "Попугай может говорить." },
+  { "es": "Mariposa", "ru": "Бабочка", "pron": "Babochka", "ejemplo": "Бабочка летает над полем." },
+  { "es": "Mapache", "ru": "Енот", "pron": "Yenot", "ejemplo": "Енот моет еду." },
+  { "es": "Medusa", "ru": "Медуза", "pron": "Meduza", "ejemplo": "Медуза плавает в море." },
+  { "es": "Mono", "ru": "Обезьяна", "pron": "Obezyana", "ejemplo": "Обезьяна прыгает по деревьям." },
+  { "es": "Mosquito", "ru": "Комар", "pron": "Komar", "ejemplo": "Комар жалит людей." },
+  { "es": "Murciélago", "ru": "Летучая мышь", "pron": "Letuchaya mysh", "ejemplo": "Летучая мышь летает ночью." },
+  { "es": "Nutria", "ru": "Выдра", "pron": "Vydra", "ejemplo": "Выдра плавает в реке." },
+  { "es": "Oso", "ru": "Медведь", "pron": "Medvyed", "ejemplo": "Медведь любит мёд." },
+  { "es": "Oveja", "ru": "Овца", "pron": "Ovtsa", "ejemplo": "Овца даёт шерсть." },
+  { "es": "Panda", "ru": "Панда", "pron": "Panda", "ejemplo": "Панда ест бамбук." },
+  { "es": "Pantera", "ru": "Пантера", "pron": "Pantera", "ejemplo": "Пантера охотится тихо." },
+  { "es": "Pato", "ru": "Утка", "pron": "Utka", "ejemplo": "Утка плавает в пруду." },
+  { "es": "Pavo", "ru": "Индюк", "pron": "Indyuk", "ejemplo": "Индюк ходит по двору." },
+  { "es": "Pelícano", "ru": "Пеликан", "pron": "Pelikan", "ejemplo": "Пеликан ловит рыбу." },
+  { "es": "Perro", "ru": "Собака", "pron": "Sabaka", "ejemplo": "Собака — лучший друг." },
+  { "es": "Pez", "ru": "Рыба", "pron": "Ryba", "ejemplo": "Рыба плавает в воде." },
+  { "es": "Pingüino", "ru": "Пингвин", "pron": "Pingvin", "ejemplo": "Пингвины живут в Антарктиде." },
+  { "es": "Pulpo", "ru": "Осьминог", "pron": "Osmínog", "ejemplo": "Осьминог выпускает чернила." },
+  { "es": "Rana", "ru": "Лягушка", "pron": "Lyagushka", "ejemplo": "Лягушка прыгает по болоту." },
+  { "es": "Ratón", "ru": "Мышь", "pron": "Mysh", "ejemplo": "Мышь бегает по кухне." },
+  { "es": "Rinoceronte", "ru": "Носорог", "pron": "Nosorog", "ejemplo": "Носорог имеет рог." },
+  { "es": "Salamandra", "ru": "Саламандра", "pron": "Salamandra", "ejemplo": "Саламандра живёт во влажных местах." },
+  { "es": "Serpiente", "ru": "Змея", "pron": "Zmeya", "ejemplo": "Змея скользит по земле." },
+  { "es": "Tiburón", "ru": "Акула", "pron": "Akula", "ejemplo": "Акула охотится в море." },
+  { "es": "Tigre", "ru": "Тигр", "pron": "Tigr", "ejemplo": "Тигр живёт в джунглях." },
+  { "es": "Topo", "ru": "Крот", "pron": "Krot", "ejemplo": "Крот роет землю." },
+  { "es": "Tortuga", "ru": "Черепаха", "pron": "Chyeryepakha", "ejemplo": "Черепаха очень медленная." },
+  { "es": "Zorro", "ru": "Лиса", "pron": "Lisa", "ejemplo": "Лиса хитрая." },
+
+
+
+
+  { "es": "Rojo", "ru": "Красный", "pron": "Krasnyj", "ejemplo": "Красный цвет привлекает внимание." },
+  { "es": "Azul", "ru": "Синий", "pron": "Siniy", "ejemplo": "Синий цвет ассоциируется со спокойствием." },
+  { "es": "Amarillo", "ru": "Жёлтый", "pron": "Zhyoltyj", "ejemplo": "Жёлтый цвет напоминает солнце." },
+  { "es": "Verde", "ru": "Зелёный", "pron": "Zelyonyj", "ejemplo": "Зелёный — цвет природы." },
+  { "es": "Naranja", "ru": "Оранжевый", "pron": "Oranzhevyj", "ejemplo": "Оранжевый цвет тёплый и яркий." },
+  { "es": "Morado", "ru": "Фиолетовый", "pron": "Fioletovyj", "ejemplo": "Фиолетовый цвет выглядит загадочно." },
+  { "es": "Rosa", "ru": "Розовый", "pron": "Rozovyj", "ejemplo": "Розовый цвет нежный." },
+  { "es": "Café", "ru": "Коричневый", "pron": "Korichnevyj", "ejemplo": "Коричневый цвет часто встречается в природе." },
+  { "es": "Negro", "ru": "Чёрный", "pron": "Chyornyj", "ejemplo": "Чёрный цвет универсален." },
+  { "es": "Blanco", "ru": "Белый", "pron": "Belyj", "ejemplo": "Белый цвет символизирует чистоту." },
+  { "es": "Gris", "ru": "Серый", "pron": "Seryj", "ejemplo": "Серый цвет очень нейтральный." },
+  { "es": "Turquesa", "ru": "Бирюзовый", "pron": "Biryuzovyj", "ejemplo": "Бирюзовый цвет ассоциируется с морем." },
+  { "es": "Dorado", "ru": "Золотой", "pron": "Zolotoj", "ejemplo": "Золотой цвет символизирует богатство." },
+  { "es": "Plateado", "ru": "Серебристый", "pron": "Serebristyj", "ejemplo": "Серебристый цвет выглядит современно." },
+  { "es": "Beige", "ru": "Бежевый", "pron": "Bezhevyj", "ejemplo": "Бежевый цвет спокойный." },
+  { "es": "Celeste", "ru": "Голубой", "pron": "Goluboj", "ejemplo": "Голубой цвет напоминает небо." },
+  { "es": "Vino", "ru": "Бордовый", "pron": "Bordovyj", "ejemplo": "Бордовый цвет выглядит элегантно." },
+  { "es": "Lima", "ru": "Лаймовый", "pron": "Lajmovyj", "ejemplo": "Лаймовый цвет яркий и fresco." },
+  { "es": "Lavanda", "ru": "Лавандовый", "pron": "Lavandovyj", "ejemplo": "Лавандовый цвет мягкий и agradable." },
+  { "es": "Esmeralda", "ru": "Изумрудный", "pron": "Izumrudnyj", "ejemplo": "Изумрудный цвет глубокий и красивый." },
+
+
+  
+  { "es": "Cabeza", "ru": "Голова", "pron": "Golová", "ejemplo": "У него болит голова." },
+  { "es": "Cara", "ru": "Лицо", "pron": "Litsó", "ejemplo": "Её лицо светилось улыбкой." },
+  { "es": "Ojo", "ru": "Глаз", "pron": "Glaz", "ejemplo": "У него карие глаза." },
+  { "es": "Ojos", "ru": "Глаза", "pron": "Glazá", "ejemplo": "Глаза блестят на солнце." },
+  { "es": "Nariz", "ru": "Нос", "pron": "Nos", "ejemplo": "У него маленький нос." },
+  { "es": "Boca", "ru": "Рот", "pron": "Rot", "ejemplo": "Он открыл рот, чтобы сказать что-то." },
+  { "es": "Diente", "ru": "Зуб", "pron": "Zub", "ejemplo": "У меня болит зуб." },
+  { "es": "Dientes", "ru": "Зубы", "pron": "Zuby", "ejemplo": "У неё белые зубы." },
+  { "es": "Lengua", "ru": "Язык", "pron": "Yazyk", "ejemplo": "Он показал язык." },
+  { "es": "Pestañas", "ru": "Ресницы", "pron": "Resnitsy", "ejemplo": "У неё длинные ресницы." },
+  { "es": "Cejas", "ru": "Брови", "pron": "Brovy", "ejemplo": "У него густые брови." },
+  { "es": "Oreja", "ru": "Ухо", "pron": "Ujo", "ejemplo": "Она носит серьги в ухе." },
+  { "es": "Orejas", "ru": "Уши", "pron": "Ushi", "ejemplo": "У него красные уши от холода." },
+  { "es": "Frente", "ru": "Лоб", "pron": "Lob", "ejemplo": "У него высокий лоб." },
+  { "es": "Cuello", "ru": "Шея", "pron": "Sheya", "ejemplo": "Она надела шарф на шею." },
+  { "es": "Hombro", "ru": "Плечо", "pron": "Plecho", "ejemplo": "Он положил руку мне на плечо." },
+  { "es": "Hombros", "ru": "Плечи", "pron": "Plechi", "ejemplo": "У него широкие плечи." },
+  { "es": "Brazo", "ru": "Рука", "pron": "Ruká", "ejemplo": "У него сильная рука." },
+  { "es": "Brazos", "ru": "Руки", "pron": "Ruki", "ejemplo": "Он поднял руки вверх." },
+  { "es": "Codo", "ru": "Локоть", "pron": "Lokot", "ejemplo": "Она ударилась локтем." },
+  { "es": "Muñeca", "ru": "Запястье", "pron": "Zapastyé", "ejemplo": "Часы на запястье." },
+  { "es": "Mano", "ru": "Кисть", "pron": "Kist", "ejemplo": "Она подняла кисть вверх." },
+  { "es": "Manos", "ru": "Кисти", "pron": "Kisti", "ejemplo": "У него тёплые руки." },
+  { "es": "Dedo", "ru": "Палец", "pron": "Palyets", "ejemplo": "Он порезал палец." },
+  { "es": "Dedos", "ru": "Пальцы", "pron": "Paltsy", "ejemplo": "Она согнула пальцы." },
+  { "es": "Uña", "ru": "Ноготь", "pron": "Nogot", "ejemplo": "Она покрасила ногти." },
+  { "es": "Uñas", "ru": "Ногти", "pron": "Nogti", "ejemplo": "У неё длинные ногти." },
+  { "es": "Pecho", "ru": "Грудь", "pron": "Grud", "ejemplo": "Он ударил себя в грудь." },
+  { "es": "Espalda", "ru": "Спина", "pron": "Spina", "ejemplo": "У него болит спина." },
+  { "es": "Cintura", "ru": "Талия", "pron": "Taliya", "ejemplo": "У неё тонкая талия." },
+  { "es": "Cadera", "ru": "Бедро", "pron": "Bedró", "ejemplo": "Он получил удар по бедру." },
+  { "es": "Caderas", "ru": "Бёдра", "pron": "Byódra", "ejemplo": "У неё широкие бёдра." },
+  { "es": "Vientre", "ru": "Живот", "pron": "Zhivot", "ejemplo": "У него болит живот." },
+  { "es": "Barriga", "ru": "Живот", "pron": "Zhivot", "ejemplo": "Он держится за живот." },
+  { "es": "Ombligo", "ru": "Пупок", "pron": "Pupok", "ejemplo": "У младенца маленький пупок." },
+  { "es": "Pierna", "ru": "Нога", "pron": "Nogá", "ejemplo": "Он сломал ногу." },
+  { "es": "Piernas", "ru": "Ноги", "pron": "Nogi", "ejemplo": "Её ноги устали." },
+  { "es": "Rodilla", "ru": "Колено", "pron": "Koleno", "ejemplo": "Он упал на колено." },
+  { "es": "Tobillo", "ru": "Лодыжка", "pron": "Lodyzhka", "ejemplo": "Она подвернула лодыжку." },
+  { "es": "Pie", "ru": "Ступня", "pron": "Stupnya", "ejemplo": "Ступня болит после долгой ходьбы." },
+  { "es": "Pies", "ru": "Ступни", "pron": "Stupni", "ejemplo": "У него холодные ступни." },
+  { "es": "Talón", "ru": "Пятка", "pron": "Pyatka", "ejemplo": "Она почувствовала боль в пятке." },
+  { "es": "Corazón", "ru": "Сердце", "pron": "Syerdtse", "ejemplo": "Сердце быстро бьётся." },
+  { "es": "Pulmón", "ru": "Лёгкое", "pron": "Lyogkoye", "ejemplo": "У человека два лёгких." },
+  { "es": "Estómago (órgano)", "ru": "Желудок", "pron": "Zheludok", "ejemplo": "Желудок переваривает пищу." },
+  { "es": "Hígado", "ru": "Печень", "pron": "Pyechen", "ejemplo": "Печень очищает кровь." },
+  { "es": "Cerebro", "ru": "Мозг", "pron": "Mozg", "ejemplo": "Мозг контролирует тело." },
+  { "es": "Hueso", "ru": "Кость", "pron": "Kost", "ejemplo": "Кость заживает медленно." },
+  { "es": "Piel", "ru": "Кожа", "pron": "Kozha", "ejemplo": "Кожа защищает тело." },
+  { "es": "Sangre", "ru": "Кровь", "pron": "Krov", "ejemplo": "Кровь течёт по венам." },
+  { "es": "Vena", "ru": "Вена", "pron": "Vena", "ejemplo": "Вена проходит по руке." },
+  { "es": "Arteria", "ru": "Артерия", "pron": "Arteriya", "ejemplo": "Артерии перекачивают кровь." },
+  { "es": "Pulso", "ru": "Пульс", "pron": "Puls", "ejemplo": "У него слабый пульс." },
+  { "es": "Columna vertebral", "ru": "Позвоночник", "pron": "Pozvonochnik", "ejemplo": "Позвоночник поддерживает тело." },
+  { "es": "Cráneo", "ru": "Череп", "pron": "Chyeryep", "ejemplo": "Череп защищает мозг." },
+  { "es": "Mandíbula", "ru": "Челюсть", "pron": "Chelyust", "ejemplo": "Он сломал челюсть." },
+
+
+
+  { "es": "Acantilado", "ru": "Утёс", "pron": "utyos", "ejemplo": "Высокий утёс стоит над морем." },
+  { "es": "Agua", "ru": "Вода", "pron": "vadá", "ejemplo": "Вода в реке холодная." },
+  { "es": "Aguas termales", "ru": "Термальные воды", "pron": "terminalnye vody", "ejemplo": "Термальные воды полезны для здоровья." },
+  { "es": "Alga", "ru": "Водоросль", "pron": "vódorosl", "ejemplo": "Водоросли растут у берега." },
+  { "es": "Amanecer", "ru": "Рассвет", "pron": "rassvyet", "ejemplo": "Мы встретили рассвет у озера." },
+  { "es": "Amazonas (selva)", "ru": "Амазония", "pron": "Amazoniya", "ejemplo": "Амазония — самый большой тропический лес." },
+  { "es": "Árbol", "ru": "Дерево", "pron": "dyéreva", "ejemplo": "Большое дерево растёт в саду." },
+  { "es": "Arena", "ru": "Песок", "pron": "pesók", "ejemplo": "Песок был тёплым под ногами." },
+  { "es": "Arroyo", "ru": "Ручей", "pron": "ruchéy", "ejemplo": "Ручей тихо журчит." },
+  { "es": "Atardecer", "ru": "Закат", "pron": "zakát", "ejemplo": "Закат был особенно красивым." },
+  { "es": "Aurora boreal", "ru": "Северное сияние", "pron": "sévernoye siyániye", "ejemplo": "Мы увидели северное сияние." },
+
+  { "es": "Bahía", "ru": "Бухта", "pron": "bújta", "ejemplo": "Корабль вошёл в бухту." },
+  { "es": "Bambú", "ru": "Бамбук", "pron": "bambúk", "ejemplo": "Бамбук растёт очень быстро." },
+  { "es": "Brea", "ru": "Смола", "pron": "smolá", "ejemplo": "Дерево выделяет смолу." },
+  { "es": "Brisa", "ru": "Лёгкий ветерок", "pron": "lyogkiy veterók", "ejemplo": "Лёгкий ветерок освежал воздух." },
+  { "es": "Bosque", "ru": "Лес", "pron": "lyes", "ejemplo": "Мы гуляли по густому лесу." },
+  { "es": "Brote", "ru": "Побег", "pron": "pabyeg", "ejemplo": "На дереве появились первые побеги." },
+  { "es": "Bruma", "ru": "Дымка", "pron": "dýmka", "ejemplo": "Утром над рекой висела дымка." },
+
+  { "es": "Cactus", "ru": "Кактус", "pron": "káktus", "ejemplo": "Этот кактус цветёт раз в год." },
+  { "es": "Caliza", "ru": "Известняк", "pron": "izvestnyak", "ejemplo": "Скалы сделаны из известняка." },
+  { "es": "Cascada", "ru": "Водопад", "pron": "vodapád", "ejemplo": "Водопад шумит громко." },
+  { "es": "Césped", "ru": "Газон", "pron": "gazón", "ejemplo": "Он лежал на мягком газоне." },
+  { "es": "Charco", "ru": "Лужа", "pron": "luzha", "ejemplo": "После дождя везде были лужи." },
+  { "es": "Cielo", "ru": "Небо", "pron": "néba", "ejemplo": "Небо было ясным." },
+  { "es": "Ciprés", "ru": "Кипарис", "pron": "kiparís", "ejemplo": "Кипарисы растут вдоль дороги." },
+  { "es": "Clima", "ru": "Климат", "pron": "klímat", "ejemplo": "Климат здесь мягкий." },
+  { "es": "Colina", "ru": "Холм", "pron": "holm", "ejemplo": "Дом стоит на холме." },
+  { "es": "Concha", "ru": "Ракушка", "pron": "rakúshka", "ejemplo": "Она нашла красивую ракушку." },
+  { "es": "Coral", "ru": "Корал", "pron": "korál", "ejemplo": "Кораллы образуют рифы." },
+  { "es": "Cordillera", "ru": "Горная цепь", "pron": "górnaya tsep", "ejemplo": "Горная цепь тянется на многие километры." },
+  { "es": "Cráter", "ru": "Кратер", "pron": "kráter", "ejemplo": "Кратер вулкана огромный." },
+  { "es": "Cuenca", "ru": "Бассейн (геолог.)", "pron": "basséyn", "ejemplo": "Речная система принадлежит этому бассейну." },
+  { "es": "Cueva", "ru": "Пещера", "pron": "pyeshchéra", "ejemplo": "Мы вошли в глубокую пещеру." },
+
+  { "es": "Desierto", "ru": "Пустыня", "pron": "pustýnya", "ejemplo": "Пустыня очень жаркая днём." },
+  { "es": "Dolina", "ru": "Долина", "pron": "dalína", "ejemplo": "Долина окружена горами." },
+  { "es": "Dunas", "ru": "Дюны", "pron": "dyúny", "ejemplo": "Дюны меняет ветер." },
+
+  { "es": "Eclipse", "ru": "Затмение", "pron": "zatméniye", "ejemplo": "Мы наблюдали солнечное затмение." },
+  { "es": "Encinar", "ru": "Дубрава", "pron": "dubrava", "ejemplo": "Дубрава покрывает большую часть территории." },
+  { "es": "Enredadera", "ru": "Вьюнок", "pron": "vyunók", "ejemplo": "Вьюнок обвивает стену." },
+  { "es": "Erupción", "ru": "Извержение", "pron": "izverzhéniye", "ejemplo": "Извержение было внезапным." },
+  { "es": "Estalactita", "ru": "Сталагтит", "pron": "stalagtít", "ejemplo": "Сталагтиты свисают с потолка пещеры." },
+  { "es": "Estalagmitas", "ru": "Сталагмиты", "pron": "stalagmíty", "ejemplo": "Сталагмиты растут снизу вверх." },
+  { "es": "Estepa", "ru": "Степь", "pron": "styep", "ejemplo": "Степь тянется до горизонта." },
+
+  { "es": "Fauna", "ru": "Фауна", "pron": "fáuna", "ejemplo": "Фауна региона очень разнообразная." },
+  { "es": "Flora", "ru": "Флора", "pron": "flóra", "ejemplo": "Флора включает сотни видов растений." },
+  { "es": "Fango", "ru": "Грязь", "pron": "gryaz", "ejemplo": "После дождя тропа покрылась грязью." },
+  { "es": "Filón", "ru": "Жила (минерал)", "pron": "zhíla", "ejemplo": "Была найдена жила кварца." },
+  { "es": "Filón de oro", "ru": "Золотая жила", "pron": "zolotaya zhíla", "ejemplo": "Они нашли золотую жилу." },
+  { "es": "Follaje", "ru": "Листва", "pron": "listvá", "ejemplo": "Листва шумела на ветру." },
+  { "es": "Fuente natural", "ru": "Источник", "pron": "istóchnik", "ejemplo": "Источник бьёт из-под земли." },
+
+  { "es": "Gélido", "ru": "Ледяной", "pron": "ledyanoi", "ejemplo": "Ледяной ветер пронизывал до костей." },
+  { "es": "Géiser", "ru": "Гейзер", "pron": "géyzer", "ejemplo": "Гейзер выбрасывает воду вверх." },
+  { "es": "Glaciar", "ru": "Ледник", "pron": "ledník", "ejemplo": "Ледник постепенно тает." },
+  { "es": "Grava", "ru": "Гравий", "pron": "gráviy", "ejemplo": "Дорога покрыта гравием." },
+  { "es": "Gruta", "ru": "Грот", "pron": "grot", "ejemplo": "Грот скрыт за водопадом." },
+
+  { "es": "Hielo", "ru": "Лёд", "pron": "lyod", "ejemplo": "Лёд покрыл озеро." },
+  { "es": "Hierba", "ru": "Трава", "pron": "travá", "ejemplo": "Трава зелёная и мягкая." },
+  { "es": "Hojas", "ru": "Листья", "pron": "lístya", "ejemplo": "Листья падают осенью." },
+  { "es": "Horizonte", "ru": "Горизонт", "pron": "gorizónt", "ejemplo": "Солнце скрывается за горизонтом." },
+  { "es": "Humedal", "ru": "Болото", "pron": "balóto", "ejemplo": "Болото покрыто туманом." },
+  { "es": "Huracán", "ru": "Ураган", "pron": "uragán", "ejemplo": "Ураган разрушил дома." },
+
+  { "es": "Isla", "ru": "Остров", "pron": "óstav", "ejemplo": "Остров окружён морем." },
+  { "es": "Islote", "ru": "Остовок", "pron": "ostavók", "ejemplo": "Маленький островок едва виден." },
+  { "es": "Intemperie", "ru": "Непогода", "pron": "nepagóda", "ejemplo": "Мы застали непогоду в пути." },
+
+  { "es": "Jungla", "ru": "Джунгли", "pron": "dzhúngli", "ejemplo": "Джунгли густые и влажные." },
+  { "es": "Juncos", "ru": "Тростник", "pron": "trastník", "ejemplo": "Тростник растёт у воды." },
+
+  { "es": "Lago", "ru": "Озеро", "pron": "ózera", "ejemplo": "Озеро спокойное и глубокое." },
+  { "es": "Laguna", "ru": "Лагуна", "pron": "lagúna", "ejemplo": "Лагуна отделена от моря." },
+  { "es": "Ladera", "ru": "Склон", "pron": "sklon", "ejemplo": "Мы поднимались по крутому склону." },
+  { "es": "Lava", "ru": "Лава", "pron": "láva", "ejemplo": "Лава текла из вулкана." },
+  { "es": "Lluvia", "ru": "Дождь", "pron": "dozhd", "ejemplo": "Дождь шёл весь день." },
+
+  { "es": "Mar", "ru": "Море", "pron": "móre", "ejemplo": "Море было спокойным." },
+  { "es": "Marea", "ru": "Прилив", "pron": "prilív", "ejemplo": "Прилив поднялся быстро." },
+  { "es": "Marisma", "ru": "Заболоченная местность", "pron": "zabolóchennaya místnost", "ejemplo": "Заболоченная местность труднопроходима." },
+  { "es": "Melena (planta)", "ru": "Папоротник", "pron": "páparatnik", "ejemplo": "Папоротник рос в тени." },
+  { "es": "Meteoro", "ru": "Метеор", "pron": "metéor", "ejemplo": "Метеор пролетел по небу." },
+  { "es": "Mina", "ru": "Шахта", "pron": "shákhta", "ejemplo": "Шахта была глубокой." },
+  { "es": "Montaña", "ru": "Гора", "pron": "gará", "ejemplo": "Мы поднялись на высокую гору." },
+  { "es": "Matorral", "ru": "Кустарник", "pron": "kustárnik", "ejemplo": "Кустарник растёт вдоль тропы." },
+  { "es": "Mineral", "ru": "Минерал", "pron": "mineral", "ejemplo": "Минерал имеет блестящую поверхность." },
+  { "es": "Musgo", "ru": "Мох", "pron": "mokh", "ejemplo": "Мох покрывает камни." },
+
+  { "es": "Neblina", "ru": "Туман", "pron": "tuman", "ejemplo": "Туман скрывал всё вокруг." },
+  { "es": "Nieve", "ru": "Снег", "pron": "snyeg", "ejemplo": "Снег падал медленно." },
+  { "es": "Nube", "ru": "Облако", "pron": "óblako", "ejemplo": "Белые облака плыли по небу." },
+  { "es": "Nudo (árbol)", "ru": "Суок", "pron": "suk", "ejemplo": "На дереве виден большой сук." },
+
+  { "es": "Océano", "ru": "Океан", "pron": "okeán", "ejemplo": "Океан огромен и глубок." },
+  { "es": "Oasis", "ru": "Оазис", "pron": "oázis", "ejemplo": "Оазис находился в центре пустыни." },
+  { "es": "Orilla", "ru": "Берег", "pron": "béreg", "ejemplo": "Мы стояли на берегу." },
+  { "es": "Olas", "ru": "Волны", "pron": "vólni", "ejemplo": "Волны били о скалы." },
+  { "es": "Órbita", "ru": "Орбита", "pron": "orbíta", "ejemplo": "Земля движется по орбите." },
+
+  { "es": "Pantano", "ru": "Трясина", "pron": "tryasína", "ejemplo": "Трясина опасна для путников." },
+  { "es": "Pastizal", "ru": "Пастбище", "pron": "pástbische", "ejemplo": "Коровы пасутся на пастбище." },
+  { "es": "Pedra (rocas)", "ru": "Камень", "pron": "kámen", "ejemplo": "Камень был тяжёлым." },
+  { "es": "Península", "ru": "Полуостров", "pron": "poluóstav", "ejemplo": "Полуостров окружён водой." },
+  { "es": "Pino", "ru": "Сосна", "pron": "sosná", "ejemplo": "Сосны растут в лесу." },
+  { "es": "Playa", "ru": "Пляж", "pron": "plyazh", "ejemplo": "На пляже много песка." },
+  { "es": "Prado", "ru": "Луг", "pron": "lug", "ejemplo": "Луг покрыт цветами." },
+  { "es": "Precipicio", "ru": "Обрыв", "pron": "abryv", "ejemplo": "Он стоял у края обрыва." },
+
+  { "es": "Quebrada", "ru": "Ущелье", "pron": "ushélye", "ejemplo": "Ущелье глубоко и узко." },
+  { "es": "Quetzal", "ru": "Кетцаль", "pron": "ketsál", "ejemplo": "Кетцаль живёт в тропических лесах." },
+  { "es": "Quercus", "ru": "Дуб (род растений)", "pron": "dub", "ejemplo": "Дуб — прочное дерево." },
+
+  { "es": "Ráfaga", "ru": "Порыв ветра", "pron": "poryv vétra", "ejemplo": "Порыв ветра сорвал шляпу." },
+  { "es": "Rayo", "ru": "Молния", "pron": "mólniya", "ejemplo": "Молния ударила в дерево." },
+  { "es": "Relámpago", "ru": "Вспышка молнии", "pron": "vspýshka mólnii", "ejemplo": "Вспышка осветила небо." },
+  { "es": "Río", "ru": "Река", "pron": "reká", "ejemplo": "Река течёт быстро." },
+  { "es": "Rocío", "ru": "Роса", "pron": "rasá", "ejemplo": "Роса блестела на траве." },
+  { "es": "Roca", "ru": "Скала", "pron": "skalá", "ejemplo": "Скала поднимается над долиной." },
+  { "es": "Raíz", "ru": "Корень", "pron": "kóren", "ejemplo": "Корни уходят глубоко в землю." },
+
+  { "es": "Sabana", "ru": "Саванна", "pron": "savánna", "ejemplo": "Саванна богата дикой природой." },
+  { "es": "Selva", "ru": "Тропический лес", "pron": "tropíchskiy les", "ejemplo": "Тропический лес очень густой." },
+  { "es": "Semilla", "ru": "Семя", "pron": "syémya", "ejemplo": "Семена прорастают весной." },
+  { "es": "Sierra", "ru": "Горная местность", "pron": "górnaya méstnost", "ejemplo": "Сьерра покрыта соснами." },
+  { "es": "Sol", "ru": "Солнце", "pron": "sólntse", "ejemplo": "Солнце светит ярко." },
+  { "es": "Sombra", "ru": "Тень", "pron": "ten", "ejemplo": "Мы сидели в тени дерева." },
+  { "es": "Sonda (natural subacuática)", "ru": "Подводная впадина", "pron": "podvódnaya vpadina", "ejemplo": "Подводная впадина очень глубокая." },
+  { "es": "Suelo", "ru": "Почва", "pron": "pochva", "ejemplo": "Почва здесь плодородная." },
+
+  { "es": "Tierra", "ru": "Земля", "pron": "zemlyá", "ejemplo": "Земля влажная после дождя." },
+  { "es": "Tormenta", "ru": "Буря", "pron": "búrya", "ejemplo": "Буря началась внезапно." },
+  { "es": "Tornado", "ru": "Торнадо", "pron": "tornádo", "ejemplo": "Торнадо разрушил дома." },
+  { "es": "Tronco", "ru": "Ствол", "pron": "stvól", "ejemplo": "Ствол дерева был толстым." },
+  { "es": "Tundra", "ru": "Тундра", "pron": "túndra", "ejemplo": "Тундра покрыта мхами." },
+  { "es": "Turba", "ru": "Торф", "pron": "torf", "ejemplo": "Торф используют как топливо." },
+
+  { "es": "Valle", "ru": "Долина", "pron": "dalína", "ejemplo": "Долина была зелёной и широкой." },
+  { "es": "Viento", "ru": "Ветер", "pron": "vyéter", "ejemplo": "Ветер усилился вечером." },
+  { "es": "Volcán", "ru": "Вулкан", "pron": "vulkán", "ejemplo": "Вулкан начал извергаться." },
+  { "es": "Vegetación", "ru": "Растительность", "pron": "rastítelnost", "ejemplo": "Растительность здесь густая." },
+  { "es": "Vega", "ru": "Луга", "pron": "luga", "ejemplo": "Луга тянутся вдоль реки." },
+
+  { "es": "Zona árida", "ru": "Засушливая зона", "pron": "zasúshlivaya zóna", "ejemplo": "Засушливая зона почти без растительности." },
+  { "es": "Zona costera", "ru": "Прибрежная зона", "pron": "pribrézhnaya zóna", "ejemplo": "Прибрежная зона богата рыбой." },
+  { "es": "Zona tropical", "ru": "Тропическая зона", "pron": "tropichéskaya zóna", "ejemplo": "Тропическая зона влажная и жаркая." },
+
+
+  
+  { "es": "Coche", "ru": "Машина", "pron": "Mashína", "ejemplo": "Он купил новую машину." },
+  { "es": "Carro", "ru": "Автомобиль", "pron": "Avtomobil", "ejemplo": "Автомобиль стоит на парковке." },
+  { "es": "Automóvil", "ru": "Авто", "pron": "Avto", "ejemplo": "Это его первое авто." },
+
+  { "es": "Moto", "ru": "Мотоцикл", "pron": "Mototsikl", "ejemplo": "Он едет на мотоцикле." },
+  { "es": "Motocicleta", "ru": "Мотоцикл", "pron": "Mototsikl", "ejemplo": "Мотоцикл очень быстрый." },
+
+  { "es": "Bicicleta", "ru": "Велосипед", "pron": "Velosipyed", "ejemplo": "Она поехала на велосипеде." },
+  { "es": "Bici", "ru": "Вело", "pron": "Velo", "ejemplo": "У него новое вело." },
+
+  { "es": "Autobús", "ru": "Автобус", "pron": "Avtobus", "ejemplo": "Автобус уже прибыл." },
+  { "es": "Bus", "ru": "Автобус", "pron": "Avtobus", "ejemplo": "Мы поедем на автобусе." },
+
+  { "es": "Camión", "ru": "Грузовик", "pron": "Gruzovik", "ejemplo": "Грузовик перевозит товары." },
+  { "es": "Tráiler", "ru": "Тягач", "pron": "Tyagach", "ejemplo": "Тягач тянет большой прицеп." },
+
+  { "es": "Tren", "ru": "Поезд", "pron": "Poyezd", "ejemplo": "Поезд прибывает на станцию." },
+  { "es": "Tranvía", "ru": "Трамвай", "pron": "Tramvay", "ejemplo": "Трамвай едет по рельсам." },
+  { "es": "Metro", "ru": "Метро", "pron": "Metró", "ejemplo": "Мы поехали в метро." },
+
+  { "es": "Avión", "ru": "Самолёт", "pron": "Samolyot", "ejemplo": "Самолёт взлетает." },
+  { "es": "Helicóptero", "ru": "Вертолёт", "pron": "Vertolyot", "ejemplo": "Вертолёт летит низко." },
+
+  { "es": "Barco", "ru": "Корабль", "pron": "Korabl", "ejemplo": "Корабль вышел в море." },
+  { "es": "Lancha", "ru": "Лодка", "pron": "Lodka", "ejemplo": "Лодка быстро движется." },
+  { "es": "Yate", "ru": "Яхта", "pron": "Yakhta", "ejemplo": "Яхта стоит у пристани." },
+
+  { "es": "Submarino", "ru": "Подводная лодка", "pron": "Podvodnaya lodka", "ejemplo": "Подводная лодка погружается." },
+
+  { "es": "Taxi", "ru": "Такси", "pron": "Taksi", "ejemplo": "Мы вызвали такси." },
+  { "es": "Uber", "ru": "Убер", "pron": "Uber", "ejemplo": "Он заказал Убер." },
+
+  { "es": "Patineta", "ru": "Скейтборд", "pron": "Skeytbord", "ejemplo": "Он катается на скейтборде." },
+  { "es": "Scooter", "ru": "Самокат", "pron": "Samokat", "ejemplo": "Дети катаются на самокатах." },
+
+  { "es": "Tractor", "ru": "Трактор", "pron": "Traktor", "ejemplo": "Трактор работает в поле." },
+
+  { "es": "Teleférico", "ru": "Канатная дорога", "pron": "Kanatnaya doroga", "ejemplo": "Канатная дорога поднимается в горы." },
+
+  { "es": "Nave espacial", "ru": "Космический корабль", "pron": "Kosmicheskiy korabl", "ejemplo": "Космический корабль взлетел." },
+  { "es": "Cohete", "ru": "Ракета", "pron": "Rakyeta", "ejemplo": "Ракета запускается в космос." },
+
+  { "es": "Carreta", "ru": "Повозка", "pron": "Povozka", "ejemplo": "Повозка движется медленно." },
+  { "es": "Calesa", "ru": "Карета", "pron": "Karyeta", "ejemplo": "Карета остановилась у замка." },
+
+  { "es": "Monopatín eléctrico", "ru": "Электросамокат", "pron": "Elektrosamokat", "ejemplo": "Он едет на электросамокате." },
+
+  { "es": "Segway", "ru": "Сегвей", "pron": "Segvey", "ejemplo": "Он управляет сегвеем." },
+
+  { "es": "Caravana", "ru": "Дом на колёсах", "pron": "Dom na kolyosaj", "ejemplo": "Дом на колёсах путешествует по стране." },
+
+  { "es": "Ambulancia", "ru": "Скорая помощь", "pron": "Skoraya pomoshch", "ejemplo": "Скорая помощь спешит на вызов." },
+  { "es": "Patrulla", "ru": "Патрульная машина", "pron": "Patrulnaya mashina", "ejemplo": "Патрульная машина проехала мимо." },
+
+  { "es": "Bombera (camión)", "ru": "Пожарная машина", "pron": "Pozharnaya mashina", "ejemplo": "Пожарная машина спешит на пожар." },
+
+  { "es": "Remolque", "ru": "Прицеп", "pron": "Pritsep", "ejemplo": "Прицеп прикреплён к машине." },
+
+  { "es": "Carretilla", "ru": "Тачка", "pron": "Tachka", "ejemplo": "Он везёт кирпичи в тачке." },
+
+
+
+  
+  { "es": "Espacio", "ru": "Космос", "pron": "Kósmos", "ejemplo": "Космос почти безграничен." },
+  { "es": "Universo", "ru": "Вселенная", "pron": "Vsyelénnaya", "ejemplo": "Вселенная постоянно расширяется." },
+  { "es": "Galaxia", "ru": "Галактика", "pron": "Galáktika", "ejemplo": "Мы живём в галактике Млечный Путь." },
+  { "es": "Vía Láctea", "ru": "Млечный Путь", "pron": "Mléchny Put", "ejemplo": "Млечный Путь содержит миллиарды звёзд." },
+  { "es": "Nebulosa", "ru": "Туманность", "pron": "Tumanost", "ejemplo": "Туманность Ориона хорошо видна." },
+  { "es": "Estrella", "ru": "Звезда", "pron": "Zvezdá", "ejemplo": "Эта звезда светит ярко." },
+  { "es": "Constelación", "ru": "Созвездие", "pron": "Sozvézdie", "ejemplo": "Созвездие Ориона легко узнать." },
+  { "es": "Planeta", "ru": "Планета", "pron": "Planéta", "ejemplo": "Земля — третья планета от Солнца." },
+  { "es": "Sistema Solar", "ru": "Солнечная система", "pron": "Sólnechnaya sistéma", "ejemplo": "Солнечная система состоит из восьми планет." },
+
+  { "es": "Sol", "ru": "Солнце", "pron": "Sóntse", "ejemplo": "Солнце — наша звезда." },
+  { "es": "Luna", "ru": "Луна", "pron": "Luná", "ejemplo": "Луна влияет на приливы." },
+
+  { "es": "Mercurio", "ru": "Меркурий", "pron": "Merkúriy", "ejemplo": "Меркурий — ближайшая планета к Солнцу." },
+  { "es": "Venus", "ru": "Венера", "pron": "Venéra", "ejemplo": "Венеру называют утренней звездой." },
+  { "es": "Tierra", "ru": "Земля", "pron": "Zemlyá", "ejemplo": "Земля — наш дом." },
+  { "es": "Marte", "ru": "Марс", "pron": "Mars", "ejemplo": "Марс известен как красная планета." },
+  { "es": "Júpiter", "ru": "Юпитер", "pron": "Yupíter", "ejemplo": "Юпитер — самая большая планета." },
+  { "es": "Saturno", "ru": "Сатурн", "pron": "Satuŕn", "ejemplo": "Сатурн знаменит своими кольцами." },
+  { "es": "Urano", "ru": "Уран", "pron": "Uran", "ejemplo": "Уран вращается на боку." },
+  { "es": "Neptuno", "ru": "Нептун", "pron": "Neptún", "ejemplo": "Нептун — самая дальняя планета." },
+
+  { "es": "Planeta enano", "ru": "Карликовая планета", "pron": "Kárlikovaya planéta", "ejemplo": "Плутон считается карликовой планетой." },
+  { "es": "Plutón", "ru": "Плутон", "pron": "Plutón", "ejemplo": "Плутон был раньше планетой." },
+
+  { "es": "Asteroide", "ru": "Астероид", "pron": "Asteroíd", "ejemplo": "Астероиды вращаются в поясе астероидов." },
+  { "es": "Cometa", "ru": "Комета", "pron": "Kométa", "ejemplo": "Комета оставляет за собой хвост." },
+  { "es": "Meteoro", "ru": "Метеор", "pron": "Metyor", "ejemplo": "Метеоры видны как падающие звёзды." },
+  { "es": "Meteorito", "ru": "Метеорит", "pron": "Meteorit", "ejemplo": "Метеорит упал на землю." },
+  { "es": "Cinturón de asteroides", "ru": "Пояс астероидов", "pron": "Poyas asteroídov", "ejemplo": "Пояс астероидов находится между Марсом и Юпитером." },
+
+  { "es": "Agujero negro", "ru": "Чёрная дыра", "pron": "Chyórnaya dyra", "ejemplo": "Чёрная дыра поглощает свет." },
+  { "es": "Supernova", "ru": "Сверхновая", "pron": "Sverkhnovaya", "ejemplo": "Сверхновая — взрыв умирающей звезды." },
+  { "es": "Quásar", "ru": "Квазар", "pron": "Kvazar", "ejemplo": "Квазары очень яркие объекты." },
+  { "es": "Púlsar", "ru": "Пульсар", "pron": "Pulsar", "ejemplo": "Пульсары излучают радиоволны." },
+
+  { "es": "Órbita", "ru": "Орбита", "pron": "Orbíta", "ejemplo": "Земля движется по орбите." },
+  { "es": "Gravedad", "ru": "Гравитация", "pron": "Gravitátsiya", "ejemplo": "Гравитация удерживает планеты." },
+  { "es": "Materia oscura", "ru": "Тёмная материя", "pron": "Tyomnaya materya", "ejemplo": "Тёмная материя невидима." },
+  { "es": "Energía oscura", "ru": "Тёмная энергия", "pron": "Tyomnaya énergiya", "ejemplo": "Тёмная энергия ускоряет расширение Вселенной." },
+
+  { "es": "Telescopio", "ru": "Телескоп", "pron": "Telyeskop", "ejemplo": "Телескоп помогает видеть далёкие объекты." },
+  { "es": "Telescopio espacial", "ru": "Космический телескоп", "pron": "Kosmícheskiy telyeskop", "ejemplo": "Хаббл — космический телескоп." },
+  { "es": "Observatorio", "ru": "Обсерватория", "pron": "Obsyervatóriya", "ejemplo": "Обсерватория расположена в горах." },
+
+  { "es": "Astronauta", "ru": "Космонавт", "pron": "Kosmonavt", "ejemplo": "Космонавты работают на орбите." },
+  { "es": "Astronomía", "ru": "Астрономия", "pron": "Astronómiya", "ejemplo": "Астрономия изучает небесные объекты." },
+  { "es": "Astrofísica", "ru": "Астрофизика", "pron": "Astrofízika", "ejemplo": "Астрофизика объясняет природу звёзд." },
+  { "es": "Cosmología", "ru": "Космология", "pron": "Kosmológiya", "ejemplo": "Космология изучает происхождение Вселенной." },
+
+  { "es": "Traje espacial", "ru": "Скафандр", "pron": "Skafandr", "ejemplo": "Скафандр защищает космонавта." },
+  { "es": "Nave espacial", "ru": "Космический корабль", "pron": "Kosmícheskiy korabl", "ejemplo": "Корабль вышел на орбиту." },
+  { "es": "Cohete", "ru": "Ракета", "pron": "Rakyeta", "ejemplo": "Ракета запускается в космос." },
+  { "es": "Estación espacial", "ru": "Космическая станция", "pron": "Kosmícheskaya stántsiya", "ejemplo": "МКС — крупнейшая космическая станция." },
+
+  { "es": "Satélite", "ru": "Спутник", "pron": "Sputnik", "ejemplo": "Спутник вращается вокруг Земли." },
+  { "es": "Sonda espacial", "ru": "Космическая станция-автомат", "pron": "Kosmícheskaya son­da", "ejemplo": "Сонда исследует Марс." },
+
+  { "es": "Amanecer espacial", "ru": "Космический рассвет", "pron": "Kosmícheskiy rassvyet", "ejemplo": "Космический рассвет виден с орбиты." },
+  { "es": "Eclipse solar", "ru": "Солнечное затмение", "pron": "Sólnechnoye zatménye", "ejemplo": "Солнечное затмение выглядит впечатляюще." },
+  { "es": "Eclipse lunar", "ru": "Лунное затмение", "pron": "Lúnnoye zatménye", "ejemplo": "Лунное затмение происходило ночью." },
+
+
+
+  
+  { "es": "Agua", "ru": "Вода", "pron": "Voda", "ejemplo": "Я пью много воды каждый день." },
+  { "es": "Agua con gas", "ru": "Газированная вода", "pron": "Gaziróvannaya voda", "ejemplo": "Он любит газированную воду." },
+  { "es": "Limonada", "ru": "Лимонад", "pron": "Limonád", "ejemplo": "Лимонад очень освежает." },
+  { "es": "Naranjada", "ru": "Апельсиновый напиток", "pron": "Apelsínovy napítok", "ejemplo": "Она заказала апельсиновый напиток." },
+  { "es": "Té caliente", "ru": "Горячий чай", "pron": "Garyáchiy chay", "ejemplo": "Горячий чай согревает зимой." },
+  { "es": "Té helado", "ru": "Холодный чай", "pron": "Kholódny chay", "ejemplo": "Холодный чай очень приятный летом." },
+  { "es": "Té verde", "ru": "Зелёный чай", "pron": "Zelyóny chay", "ejemplo": "Зелёный чай полезен для здоровья." },
+  { "es": "Té negro", "ru": "Чёрный чай", "pron": "Chyórny chay", "ejemplo": "Чёрный чай популярен в мире." },
+  { "es": "Café", "ru": "Кофе", "pron": "Kofe", "ejemplo": "Я пью кофе утром." },
+  { "es": "Expreso", "ru": "Эспрессо", "pron": "Espréso", "ejemplo": "Эспрессо — крепкий кофе." },
+  { "es": "Capuchino", "ru": "Капучино", "pron": "Kapuchíno", "ejemplo": "Она заказала капучино с молоком." },
+  { "es": "Latte", "ru": "Латте", "pron": "Látte", "ejemplo": "Латте содержит много молока." },
+  { "es": "Chocolate caliente", "ru": "Горячий шоколад", "pron": "Garyáchiy shokolád", "ejemplo": "Дети любят горячий шоколад." },
+  { "es": "Jugo de naranja", "ru": "Апельсиновый сок", "pron": "Apelsínovy sok", "ejemplo": "Он пьёт апельсиновый сок по утрам." },
+  { "es": "Jugo de manzana", "ru": "Яблочный сок", "pron": "Yáblochny sok", "ejemplo": "Яблочный сок очень вкусный." },
+  { "es": "Jugo de piña", "ru": "Ананасовый сок", "pron": "Ananásovy sok", "ejemplo": "Она любит ананасовый сок." },
+  { "es": "Jugo de mango", "ru": "Манговый сок", "pron": "Mángovy sok", "ejemplo": "Манговый сок сладкий." },
+  { "es": "Leche", "ru": "Молоко", "pron": "Molokó", "ejemplo": "Молоко полезно детям." },
+  { "es": "Leche de almendra", "ru": "Миндальное молоко", "pron": "Mindálnoye molokó", "ejemplo": "Она пьёт миндальное молоко." },
+  { "es": "Refresco", "ru": "Газировка", "pron": "Gaziróvka", "ejemplo": "Он редко пьёт газировку." },
+  { "es": "Bebida energética", "ru": "Энергетик", "pron": "Energétik", "ejemplo": "Энергетики дают энергию." },
+  { "es": "Cerveza", "ru": "Пиво", "pron": "Pívo", "ejemplo": "Пиво популярно летом." },
+  { "es": "Vino tinto", "ru": "Красное вино", "pron": "Krásnoye vinó", "ejemplo": "Красное вино хорошо подходит к мясу." },
+  { "es": "Vino blanco", "ru": "Белое вино", "pron": "Bélaye vinó", "ejemplo": "Белое вино пьют охлаждённым." },
+
+
+
+  
+  { "es": "Manzana", "ru": "Яблоко", "pron": "Yábloko", "ejemplo": "Я ем красное яблоко." },
+  { "es": "Banana", "ru": "Банан", "pron": "Banán", "ejemplo": "Бананы — сладкие фрукты." },
+  { "es": "Naranja", "ru": "Апельсин", "pron": "Apelsín", "ejemplo": "Апельсины богаты витамином C." },
+  { "es": "Uva", "ru": "Виноград", "pron": "Vinográt", "ejemplo": "Виноград бывает зелёный и чёрный." },
+  { "es": "Mango", "ru": "Манго", "pron": "Mángo", "ejemplo": "Манго — тропический фрукт." },
+  { "es": "Piña", "ru": "Ананас", "pron": "Ananás", "ejemplo": "Ананас очень ароматный." },
+  { "es": "Sandía", "ru": "Арбуз", "pron": "Arbúz", "ejemplo": "Арбуз едят летом." },
+  { "es": "Melón", "ru": "Дыня", "pron": "Dýnya", "ejemplo": "Дыня очень сочная." },
+  { "es": "Tomate", "ru": "Помидор", "pron": "Pomidór", "ejemplo": "Помидоры используют в салатах." },
+  { "es": "Lechuga", "ru": "Салат", "pron": "Salát", "ejemplo": "Салат — основа многих блюд." },
+  { "es": "Zanahoria", "ru": "Морковь", "pron": "Markóf", "ejemplo": "Морковь полезна для глаз." },
+  { "es": "Cebolla", "ru": "Лук", "pron": "Luk", "ejemplo": "Лук придаёт блюдам аромат." },
+  { "es": "Papas", "ru": "Картофель", "pron": "Kartófel", "ejemplo": "Картофель можно жарить или варить." },
+  { "es": "Arroz", "ru": "Рис", "pron": "Ris", "ejemplo": "Рис едят во многих странах." },
+  { "es": "Frijoles", "ru": "Фасоль", "pron": "Fasól", "ejemplo": "Фасоль — хороший источник белка." },
+  { "es": "Pasta", "ru": "Паста", "pron": "Pásta", "ejemplo": "Паста бывает разных видов." },
+  { "es": "Pizza", "ru": "Пицца", "pron": "Pítsa", "ejemplo": "Пицца очень популярна." },
+  { "es": "Hamburguesa", "ru": "Гамбургер", "pron": "Gámburger", "ejemplo": "Он заказал гамбургер с queso." },
+  { "es": "Tacos", "ru": "Тако", "pron": "Tako", "ejemplo": "Тако — традиционная мексиканская еда." },
+  { "es": "Sopa de pollo", "ru": "Куриный суп", "pron": "Kuríny sup", "ejemplo": "Куриный суп согревает." },
+  { "es": "Carne", "ru": "Мясо", "pron": "Myáso", "ejemplo": "Мясо богато белком." },
+  { "es": "Pescado", "ru": "Рыба", "pron": "Rýba", "ejemplo": "Рыба полезна для здоровья." },
+  { "es": "Huevos", "ru": "Яйца", "pron": "Yáytsa", "ejemplo": "Яйца — универсальный продукт." },
+  { "es": "Pan", "ru": "Хлеб", "pron": "Khlyeb", "ejemplo": "Хлеб нужен к завтраку." },
+  { "es": "Queso", "ru": "Сыр", "pron": "Syr", "ejemplo": "Сыр бывает мягким и твёрдым." },
+  { "es": "Yogurt", "ru": "Йогурт", "pron": "Yógurt", "ejemplo": "Йогурт полезен для желудка." },
+  { "es": "Helado", "ru": "Мороженое", "pron": "Morózhenoye", "ejemplo": "Мороженое любят дети." },
+
+
+
+
+  
+  { "es": "Tecnología", "ru": "Технология", "pron": "Tekhnologiya", "ejemplo": "Технология развивается очень быстро." },
+  
+  { "es": "Computadora", "ru": "Компьютер", "pron": "Kompyúter", "ejemplo": "Я работаю на компьютере каждый день." },
+  { "es": "Laptop", "ru": "Ноутбук", "pron": "Nóutbuk", "ejemplo": "Она купила новый ноутбук." },
+  { "es": "Tablet", "ru": "Планшет", "pron": "Planshét", "ejemplo": "Планшет удобен для работы." },
+  { "es": "Teléfono", "ru": "Телефон", "pron": "Telyefón", "ejemplo": "Телефон разрядился." },
+  { "es": "Smartphone", "ru": "Смартфон", "pron": "Smartfón", "ejemplo": "У меня новый смартфон." },
+  { "es": "Auriculares", "ru": "Наушники", "pron": "Naúshniki", "ejemplo": "Я слушаю музыку в наушниках." },
+  { "es": "Altavoz", "ru": "Колонка", "pron": "Kolónka", "ejemplo": "Эта колонка звучит громко." },
+  { "es": "Monitor", "ru": "Монитор", "pron": "Monitór", "ejemplo": "Монитор большого размера удобен." },
+  { "es": "Teclado", "ru": "Клавиатура", "pron": "Klaviatúra", "ejemplo": "Клавиатура механическая." },
+  { "es": "Ratón", "ru": "Мышь", "pron": "Mysh", "ejemplo": "Мышь беспроводная." },
+
+  { "es": "Impresora", "ru": "Принтер", "pron": "Prínter", "ejemplo": "Принтер печатает документы." },
+  { "es": "Escáner", "ru": "Сканер", "pron": "Skáner", "ejemplo": "Сканер сканирует фотографии." },
+
+  { "es": "Internet", "ru": "Интернет", "pron": "Internet", "ejemplo": "Интернет работает медленно." },
+  { "es": "Wi-Fi", "ru": "Вай-фай", "pron": "Vay-fay", "ejemplo": "Вай-фай подключён." },
+  { "es": "Red", "ru": "Сеть", "pron": "Set", "ejemplo": "Сеть нестабильна сегодня." },
+  { "es": "Página web", "ru": "Веб-сайт", "pron": "Veb-sayt", "ejemplo": "Я нашёл информацию на веб-сайте." },
+  { "es": "Navegador", "ru": "Браузер", "pron": "Bráuzer", "ejemplo": "Я открыл сайт в браузере." },
+  { "es": "Correo electrónico", "ru": "Электронная почта", "pron": "Elektrónnaya póchta", "ejemplo": "Я получил электронное письмо." },
+
+  { "es": "Aplicación", "ru": "Приложение", "pron": "Prilozhénie", "ejemplo": "Приложение быстро загружается." },
+  { "es": "Software", "ru": "Программное обеспечение", "pron": "Programmnoye obespechéniye", "ejemplo": "Программное обеспечение обновляется." },
+  { "es": "Sistema operativo", "ru": "Операционная система", "pron": "Operatsiónnaya sistéma", "ejemplo": "Операционная система Windows популярна." },
+
+  { "es": "Hardware", "ru": "Аппаратное обеспечение", "pron": "Apparátnoye obespechéniye", "ejemplo": "Аппаратное обеспечение включает процессор." },
+  { "es": "Procesador", "ru": "Процессор", "pron": "Protséssor", "ejemplo": "Процессор очень мощный." },
+  { "es": "Memoria RAM", "ru": "Оперативная память", "pron": "Operatívnaya pámyat", "ejemplo": "Ему нужна больше оперативной памяти." },
+  { "es": "Disco duro", "ru": "Жёсткий диск", "pron": "Zhóstki disk", "ejemplo": "Жёсткий диск хранит файлы." },
+  { "es": "SSD", "ru": "ССД", "pron": "Es-es-dé", "ejemplo": "ССД работает быстрее жёсткого диска." },
+  { "es": "Tarjeta gráfica", "ru": "Видеокарта", "pron": "Vidyeokárta", "ejemplo": "Видеокарта важна для игр." },
+  { "es": "Placa madre", "ru": "Материнская плата", "pron": "Materínskaya pláta", "ejemplo": "Материнская плата соединяет все компоненты." },
+
+  { "es": "USB", "ru": "ЮСБ", "pron": "Yus-bé", "ejemplo": "Он подключил флешку к ЮСБ." },
+  { "es": "Cable", "ru": "Кабель", "pron": "Kábel", "ejemplo": "Кабель слишком короткий." },
+  { "es": "Cargador", "ru": "Зарядное устройство", "pron": "Zaryádnoye ustroystvo", "ejemplo": "Где моё зарядное устройство?" },
+  { "es": "Batería", "ru": "Батарея", "pron": "Bataréya", "ejemplo": "Батарея быстро разряжается." },
+
+  { "es": "Pantalla táctil", "ru": "Сенсорный экран", "pron": "Sénsorny ekrán", "ejemplo": "Сенсорный экран удобен." },
+  { "es": "Cámara", "ru": "Камера", "pron": "Kámera", "ejemplo": "Камера делает чёткие фото." },
+  { "es": "Micrófono", "ru": "Микрофон", "pron": "Mikrofon", "ejemplo": "Микрофон хорошо записывает звук." },
+
+  { "es": "Inteligencia Artificial", "ru": "Искусственный интеллект", "pron": "Iskústvenny intellekt", "ejemplo": "Искусственный интеллект помогает людям." },
+  { "es": "Robot", "ru": "Робот", "pron": "Róbot", "ejemplo": "Роботы выполняют сложные задачи." },
+  { "es": "Base de datos", "ru": "База данных", "pron": "Báza dánnykh", "ejemplo": "База данных хранит информацию." },
+  { "es": "Servidor", "ru": "Сервер", "pron": "Sérver", "ejemplo": "Сервер требует перезагрузки." },
+  { "es": "Programación", "ru": "Программирование", "pron": "Programmírovaniye", "ejemplo": "Программирование — важный навык." },
+  { "es": "Código", "ru": "Код", "pron": "Kod", "ejemplo": "Код нужно оптимизировать." },
+  { "es": "Algoritmo", "ru": "Алгоритм", "pron": "Algorítm", "ejemplo": "Алгоритм решает задачу." },
+  { "es": "Datos", "ru": "Данные", "pron": "Dánnyye", "ejemplo": "Данные нужно защитить." },
+
+  { "es": "Nube (cloud)", "ru": "Облако", "pron": "Óblako", "ejemplo": "Файлы сохраняются в облаке." },
+  { "es": "Ciberseguridad", "ru": "Кибербезопасность", "pron": "Kíberbezopásnost", "ejemplo": "Кибербезопасность защищает данные." },
+  { "es": "Antivirus", "ru": "Антивирус", "pron": "Antivírus", "ejemplo": "Антивирус проверяет систему." },
+  { "es": "Firewall", "ru": "Брандмауэр", "pron": "Brandmáuer", "ejemplo": "Брандмауэр блокирует угрозы." },
+
+
+  
+  { "es": "Silla", "ru": "Стул", "pron": "Stul", "ejemplo": "Этот стул очень удобный." },
+  { "es": "Mesa", "ru": "Стол", "pron": "Stol", "ejemplo": "Мы обедаем за большим столом." },
+  { "es": "Sofá", "ru": "Диван", "pron": "Diván", "ejemplo": "Я лежу на диване и смотрю телевизор." },
+  { "es": "Cama", "ru": "Кровать", "pron": "Krovát", "ejemplo": "Кровать очень мягкая." },
+  { "es": "Colchón", "ru": "Матрас", "pron": "Matrás", "ejemplo": "Матрас слишком твёрдый." },
+  { "es": "Almohada", "ru": "Подушка", "pron": "Padúshka", "ejemplo": "Мне нужна новая подушка." },
+  { "es": "Manta", "ru": "Одеяло", "pron": "Adayálo", "ejemplo": "Одеяло тёплое и мягкое." },
+  { "es": "Sábana", "ru": "Простыня", "pron": "Prostinyá", "ejemplo": "Простыня чистая и свежая." },
+  { "es": "Armario", "ru": "Шкаф", "pron": "Shkaf", "ejemplo": "В шкафу много одежды." },
+  { "es": "Cajonera", "ru": "Комод", "pron": "Komód", "ejemplo": "Комод стоит в спальне." },
+  { "es": "Escritorio", "ru": "Письменный стол", "pron": "Písmenniy stol", "ejemplo": "Я делаю домашнее задание за письменным столом." },
+  { "es": "Lámpara", "ru": "Лампа", "pron": "Lámpa", "ejemplo": "Лампа освещает комнату." },
+  { "es": "Ventana", "ru": "Окно", "pron": "Aknó", "ejemplo": "Через окно видно солнце." },
+  { "es": "Cortina", "ru": "Штора", "pron": "Shtóra", "ejemplo": "Шторы закрывают свет." },
+  { "es": "Puerta", "ru": "Дверь", "pron": "Dver", "ejemplo": "Я открыл дверь." },
+  { "es": "Pared", "ru": "Стена", "pron": "Stená", "ejemplo": "На стене висит картина." },
+  { "es": "Techo", "ru": "Потолок", "pron": "Patalók", "ejemplo": "Потолок очень высокий." },
+  { "es": "Piso", "ru": "Пол", "pron": "Pol", "ejemplo": "Пол холодный утром." },
+  { "es": "Estante", "ru": "Полка", "pron": "Pólka", "ejemplo": "На полке стоят книги." },
+  { "es": "Librero", "ru": "Книжный шкаф", "pron": "Knízhniy shkaf", "ejemplo": "Книжный шкаф заполнен романами." },
+
+  { "es": "Refrigerador", "ru": "Холодильник", "pron": "Khaladíl'nik", "ejemplo": "В холодильнике много еды." },
+  { "es": "Microondas", "ru": "Микроволновка", "pron": "Mikravolnóvka", "ejemplo": "Я разогрел суп в микроволновке." },
+  { "es": "Horno", "ru": "Духовка", "pron": "Dujóvka", "ejemplo": "Пирог печётся в духовке." },
+  { "es": "Estufa", "ru": "Плита", "pron": "Plitá", "ejemplo": "Плита включена." },
+  { "es": "Lavadora", "ru": "Стиральная машина", "pron": "Stirálnaya mashína", "ejemplo": "Стиральная машина шумит." },
+  { "es": "Secadora", "ru": "Сушильная машина", "pron": "Sushílnaya mashína", "ejemplo": "Сушильная машина работает." },
+  { "es": "Aspiradora", "ru": "Пылесос", "pron": "Pylesós", "ejemplo": "Я пылесошу комнату." },
+  { "es": "Plancha", "ru": "Утюг", "pron": "Utyug", "ejemplo": "Я глажу одежду утюгом." },
+  { "es": "Ventilador", "ru": "Вентилятор", "pron": "Ventilyátor", "ejemplo": "Вентилятор охлаждает комнату." },
+  { "es": "Televisor", "ru": "Телевизор", "pron": "Televízor", "ejemplo": "Мы смотрим фильм по телевизору." },
+  { "es": "Control remoto", "ru": "Пульт", "pron": "Pult", "ejemplo": "Я потерял пульт." },
+
+  { "es": "Plato", "ru": "Тарелка", "pron": "Taryélka", "ejemplo": "На тарелке лежит салат." },
+  { "es": "Taza", "ru": "Чашка", "pron": "Cháshka", "ejemplo": "Я пью чай из чашки." },
+  { "es": "Vaso", "ru": "Стакан", "pron": "Stakán", "ejemplo": "В стакане вода." },
+  { "es": "Cuchara", "ru": "Ложка", "pron": "Lózhka", "ejemplo": "Я ем суп ложкой." },
+  { "es": "Tenedor", "ru": "Вилка", "pron": "Vílka", "ejemplo": "Он ест вилкой." },
+  { "es": "Cuchillo", "ru": "Нож", "pron": "Nozh", "ejemplo": "Нож острый." },
+  { "es": "Olla", "ru": "Кастрюля", "pron": "Kastryúlya", "ejemplo": "Суп варится в кастрюле." },
+  { "es": "Sartén", "ru": "Сковорода", "pron": "Skavaradá", "ejemplo": "Я жарю рыбу на сковороде." },
+
+  { "es": "Escoba", "ru": "Метла", "pron": "Metlá", "ejemplo": "Я подметаю метлой." },
+  { "es": "Recogedor", "ru": "Совок", "pron": "Savók", "ejemplo": "Совок лежит рядом с метлой." },
+  { "es": "Cubo", "ru": "Ведро", "pron": "Vidró", "ejemplo": "Я наполнил ведро водой." },
+  { "es": "Basurero", "ru": "Мусорное ведро", "pron": "Músarnoye vidró", "ejemplo": "Мусорное ведро полное." },
+  { "es": "Esponja", "ru": "Губка", "pron": "Gúbka", "ejemplo": "Губка мокрая." }
+
+
+]
+
+
+  
+
+
